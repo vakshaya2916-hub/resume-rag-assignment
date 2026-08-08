@@ -1,0 +1,9 @@
+Cloud DevOps Engineer
+
+Join the platform team responsible for repeatable cloud delivery and reliable container infrastructure.
+
+Required: 5+ years of professional experience and hands-on Kubernetes plus CI/CD delivery.
+Critical skills: AWS, Kubernetes, Terraform, Docker, Python, Linux, CI/CD, and Monitoring.
+Responsibilities include infrastructure as code, cluster operations, automated releases, incident reviews, capacity planning, and operational documentation.
+Preferred: Azure or GCP, Ansible, Jenkins, GitHub Actions, and SRE practices.
+Education: Bachelor's degree or equivalent practical experience.

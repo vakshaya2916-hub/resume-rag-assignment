@@ -1,0 +1,9 @@
+Senior Machine Learning Engineer
+
+We are hiring a Senior Machine Learning Engineer to build, deploy, and monitor predictive services for customer-facing products.
+
+Required: 5+ years of professional experience with Python and Machine Learning.
+Critical skills: Python, Machine Learning, SQL, MLOps, Docker, and either TensorFlow or PyTorch.
+The engineer will create training pipelines, production APIs, model evaluation, monitoring, and cloud deployment workflows.
+Preferred: AWS, Deep Learning, Generative AI, FastAPI, and experience mentoring engineers.
+Education: Bachelor's degree in computer science, data science, engineering, or a related field.

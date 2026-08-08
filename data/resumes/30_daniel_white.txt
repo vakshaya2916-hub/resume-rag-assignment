@@ -1,0 +1,28 @@
+Daniel White
+Product Data Analyst
+Nashville, TN | daniel.white@example.com | +1 (555) 230-1130
+
+PROFESSIONAL SUMMARY
+Product Data Analyst with 3 years of professional experience who turns operational data into trusted pipelines, analytical models, and decision-ready insights. Known for practical communication, measurable outcomes, clean documentation, and dependable cross-functional delivery.
+
+TECHNICAL SKILLS
+SQL, Python, Statistics, Tableau, Excel, Product Management, Business Analysis, dbt, Snowflake, Agile
+
+PROFESSIONAL EXPERIENCE
+Product Data Analyst | DataRiver Solutions | 2024 - Present
+- Built SQL and Python pipelines processing more than 40 million records per day with quality checks and lineage.
+- Modeled curated datasets with Statistics, reducing dashboard refresh time by 47% and reconciliation defects by 28%.
+- Partnered with analysts and business owners to define metrics, tests, retention rules, and service expectations.
+
+Product Data Analyst | InsightWorks | 2023 - 2024
+- Implemented monitoring, documentation, and cost controls for cloud data workloads.
+- Modeled curated datasets with Statistics, reducing dashboard refresh time by 47% and reconciliation defects by 28%.
+
+EDUCATION
+Bachelor's in Economics | Fictional State University
+
+PROJECTS
+Created a batch and analytical data platform using SQL, Python, and Statistics, including data quality metrics.
+
+CERTIFICATIONS
+Tableau Desktop Specialist

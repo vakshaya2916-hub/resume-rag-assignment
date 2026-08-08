@@ -1,0 +1,28 @@
+Nandini Rao
+SOC Analyst
+Chennai, India | nandini.rao@example.com | +1 (555) 221-1121
+
+PROFESSIONAL SUMMARY
+SOC Analyst with 3 years of professional experience who protects systems through detection, investigation, secure design, and risk-based controls. Known for practical communication, measurable outcomes, clean documentation, and dependable cross-functional delivery.
+
+TECHNICAL SKILLS
+SIEM, Splunk, Incident Response, Cybersecurity, Python, Linux, Cloud Security, Risk Management, Jira, Git
+
+PROFESSIONAL EXPERIENCE
+SOC Analyst | Sentinel Defense | 2024 - Present
+- Investigated security events with SIEM and Splunk, reducing mean time to contain incidents by 34%.
+- Automated evidence collection and control validation using Incident Response, improving audit readiness and analyst capacity.
+- Performed threat modeling and risk assessments for cloud and application changes before production release.
+
+SOC Analyst | TrustWave Consulting | 2023 - 2024
+- Produced incident reports, remediation plans, and practical security guidance for engineering stakeholders.
+- Automated evidence collection and control validation using Incident Response, improving audit readiness and analyst capacity.
+
+EDUCATION
+Bachelor's in Computer Science | Fictional State University
+
+PROJECTS
+Developed a security detection and response lab using SIEM, Splunk, and Incident Response with repeatable investigation playbooks.
+
+CERTIFICATIONS
+CompTIA CySA+

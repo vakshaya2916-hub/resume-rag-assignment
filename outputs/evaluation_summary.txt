@@ -1,0 +1,20 @@
+{
+  "semantic": {
+    "query_count": 6,
+    "precision_at_5": 0.9333333333333332,
+    "recall_at_10": 0.9111111111111111,
+    "mrr": 1.0,
+    "ndcg_at_10": 0.9353971918656278,
+    "mean_latency_ms": 11.64251466677039,
+    "p95_latency_ms": 12.770066250141099
+  },
+  "hybrid": {
+    "query_count": 6,
+    "precision_at_5": 0.9,
+    "recall_at_10": 0.9666666666666667,
+    "mrr": 1.0,
+    "ndcg_at_10": 0.9652414829746655,
+    "mean_latency_ms": 11.738628333356852,
+    "p95_latency_ms": 12.574119750070167
+  }
+}

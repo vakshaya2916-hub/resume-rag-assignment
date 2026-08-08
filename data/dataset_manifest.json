@@ -1,0 +1,707 @@
+{
+  "fictional_data_notice": "All names, emails, phone numbers, employers, and achievements are synthetic.",
+  "resume_count": 36,
+  "job_description_count": 6,
+  "format_counts": {
+    "pdf": 12,
+    "docx": 12,
+    "txt": 12
+  },
+  "candidates": [
+    {
+      "name": "John Doe",
+      "filename": "01_john_doe.pdf",
+      "title": "Senior Machine Learning Engineer",
+      "years": 7,
+      "group": "ml",
+      "skills": [
+        "Python",
+        "Machine Learning",
+        "Deep Learning",
+        "TensorFlow",
+        "PyTorch",
+        "scikit-learn",
+        "SQL",
+        "AWS",
+        "MLOps",
+        "Docker"
+      ]
+    },
+    {
+      "name": "Priya Nair",
+      "filename": "02_priya_nair.docx",
+      "title": "Data Scientist",
+      "years": 5,
+      "group": "ml",
+      "skills": [
+        "Python",
+        "Machine Learning",
+        "Statistics",
+        "Pandas",
+        "NumPy",
+        "scikit-learn",
+        "SQL",
+        "Tableau",
+        "AWS",
+        "MLOps"
+      ]
+    },
+    {
+      "name": "Miguel Santos",
+      "filename": "03_miguel_santos.txt",
+      "title": "NLP Engineer",
+      "years": 4,
+      "group": "ml",
+      "skills": [
+        "Python",
+        "NLP",
+        "Generative AI",
+        "Machine Learning",
+        "PyTorch",
+        "TensorFlow",
+        "FastAPI",
+        "Docker",
+        "GCP",
+        "SQL"
+      ]
+    },
+    {
+      "name": "Sarah Chen",
+      "filename": "04_sarah_chen.pdf",
+      "title": "Computer Vision Engineer",
+      "years": 6,
+      "group": "ml",
+      "skills": [
+        "Python",
+        "Computer Vision",
+        "Deep Learning",
+        "Machine Learning",
+        "PyTorch",
+        "TensorFlow",
+        "NumPy",
+        "Docker",
+        "AWS",
+        "MLOps"
+      ]
+    },
+    {
+      "name": "Ahmed Khan",
+      "filename": "05_ahmed_khan.docx",
+      "title": "AI Research Engineer",
+      "years": 3,
+      "group": "ml",
+      "skills": [
+        "Python",
+        "Generative AI",
+        "NLP",
+        "Deep Learning",
+        "PyTorch",
+        "Machine Learning",
+        "FastAPI",
+        "Docker",
+        "Azure",
+        "Git"
+      ]
+    },
+    {
+      "name": "Emily Johnson",
+      "filename": "06_emily_johnson.txt",
+      "title": "Junior Data Analyst",
+      "years": 2,
+      "group": "ml",
+      "skills": [
+        "Python",
+        "SQL",
+        "Excel",
+        "Power BI",
+        "Tableau",
+        "Statistics",
+        "Pandas",
+        "Business Analysis",
+        "Git"
+      ]
+    },
+    {
+      "name": "David Kim",
+      "filename": "07_david_kim.pdf",
+      "title": "Senior Python Backend Engineer",
+      "years": 8,
+      "group": "web",
+      "skills": [
+        "Python",
+        "Django",
+        "FastAPI",
+        "REST APIs",
+        "Microservices",
+        "PostgreSQL",
+        "Redis",
+        "Docker",
+        "Kubernetes",
+        "AWS",
+        "CI/CD"
+      ]
+    },
+    {
+      "name": "Aisha Patel",
+      "filename": "08_aisha_patel.docx",
+      "title": "Full Stack Developer",
+      "years": 5,
+      "group": "web",
+      "skills": [
+        "TypeScript",
+        "JavaScript",
+        "React",
+        "Node.js",
+        "Python",
+        "FastAPI",
+        "REST APIs",
+        "PostgreSQL",
+        "Docker",
+        "GitHub Actions",
+        "Agile"
+      ]
+    },
+    {
+      "name": "Carlos Rivera",
+      "filename": "09_carlos_rivera.txt",
+      "title": "Java Backend Developer",
+      "years": 7,
+      "group": "web",
+      "skills": [
+        "Java",
+        "Spring Boot",
+        "REST APIs",
+        "Microservices",
+        "PostgreSQL",
+        "Kafka",
+        "Docker",
+        "Kubernetes",
+        "AWS",
+        "Jenkins",
+        "Git"
+      ]
+    },
+    {
+      "name": "Sophia Martin",
+      "filename": "10_sophia_martin.pdf",
+      "title": "Frontend Engineer",
+      "years": 4,
+      "group": "web",
+      "skills": [
+        "TypeScript",
+        "JavaScript",
+        "React",
+        "HTML",
+        "CSS",
+        "REST APIs",
+        "GraphQL",
+        "Cypress",
+        "Git",
+        "Agile",
+        "UX Design"
+      ]
+    },
+    {
+      "name": "Noah Williams",
+      "filename": "11_noah_williams.docx",
+      "title": ".NET Software Engineer",
+      "years": 6,
+      "group": "web",
+      "skills": [
+        "C#",
+        "Azure",
+        "REST APIs",
+        "Microservices",
+        "SQL",
+        "PostgreSQL",
+        "Docker",
+        "Kubernetes",
+        "CI/CD",
+        "Git",
+        "Agile"
+      ]
+    },
+    {
+      "name": "Meera Iyer",
+      "filename": "12_meera_iyer.txt",
+      "title": "Mobile Application Developer",
+      "years": 5,
+      "group": "web",
+      "skills": [
+        "Flutter",
+        "React Native",
+        "Android",
+        "iOS",
+        "JavaScript",
+        "REST APIs",
+        "Firebase",
+        "Git",
+        "Agile",
+        "UX Design"
+      ]
+    },
+    {
+      "name": "Liam Brown",
+      "filename": "13_liam_brown.pdf",
+      "title": "Senior DevOps Engineer",
+      "years": 7,
+      "group": "cloud",
+      "skills": [
+        "AWS",
+        "Kubernetes",
+        "Terraform",
+        "Docker",
+        "CI/CD",
+        "Python",
+        "Linux",
+        "Ansible",
+        "Jenkins",
+        "Monitoring",
+        "Git"
+      ]
+    },
+    {
+      "name": "Rohan Gupta",
+      "filename": "14_rohan_gupta.docx",
+      "title": "Cloud Infrastructure Engineer",
+      "years": 5,
+      "group": "cloud",
+      "skills": [
+        "Azure",
+        "Kubernetes",
+        "Terraform",
+        "Docker",
+        "CI/CD",
+        "Python",
+        "Linux",
+        "Ansible",
+        "Monitoring",
+        "GitHub Actions"
+      ]
+    },
+    {
+      "name": "Isabella Rossi",
+      "filename": "15_isabella_rossi.txt",
+      "title": "Site Reliability Engineer",
+      "years": 6,
+      "group": "cloud",
+      "skills": [
+        "GCP",
+        "Kubernetes",
+        "Terraform",
+        "Docker",
+        "SRE",
+        "Python",
+        "Linux",
+        "CI/CD",
+        "Monitoring",
+        "Incident Response",
+        "Git"
+      ]
+    },
+    {
+      "name": "Ethan Miller",
+      "filename": "16_ethan_miller.pdf",
+      "title": "Platform Engineer",
+      "years": 8,
+      "group": "cloud",
+      "skills": [
+        "AWS",
+        "Azure",
+        "Kubernetes",
+        "Terraform",
+        "Docker",
+        "Python",
+        "Go",
+        "Linux",
+        "CI/CD",
+        "Monitoring",
+        "GitHub Actions"
+      ]
+    },
+    {
+      "name": "Fatima Zahra",
+      "filename": "17_fatima_zahra.docx",
+      "title": "Linux Systems Engineer",
+      "years": 4,
+      "group": "cloud",
+      "skills": [
+        "Linux",
+        "Ansible",
+        "Python",
+        "Docker",
+        "AWS",
+        "Azure",
+        "CI/CD",
+        "Monitoring",
+        "Git",
+        "Cybersecurity"
+      ]
+    },
+    {
+      "name": "Lucas Silva",
+      "filename": "18_lucas_silva.txt",
+      "title": "Cloud Support Engineer",
+      "years": 3,
+      "group": "cloud",
+      "skills": [
+        "AWS",
+        "Azure",
+        "Linux",
+        "Docker",
+        "Python",
+        "Terraform",
+        "Incident Response",
+        "Monitoring",
+        "Git",
+        "Jira"
+      ]
+    },
+    {
+      "name": "Olivia Davis",
+      "filename": "19_olivia_davis.pdf",
+      "title": "Cybersecurity Analyst",
+      "years": 6,
+      "group": "security",
+      "skills": [
+        "Cybersecurity",
+        "SIEM",
+        "Splunk",
+        "Incident Response",
+        "Python",
+        "Cloud Security",
+        "Risk Management",
+        "Linux",
+        "AWS",
+        "Compliance"
+      ]
+    },
+    {
+      "name": "Benjamin Wilson",
+      "filename": "20_benjamin_wilson.docx",
+      "title": "Cloud Security Engineer",
+      "years": 7,
+      "group": "security",
+      "skills": [
+        "Cloud Security",
+        "AWS",
+        "Azure",
+        "Cybersecurity",
+        "SIEM",
+        "Incident Response",
+        "Terraform",
+        "Python",
+        "Compliance",
+        "Risk Management"
+      ]
+    },
+    {
+      "name": "Nandini Rao",
+      "filename": "21_nandini_rao.txt",
+      "title": "SOC Analyst",
+      "years": 3,
+      "group": "security",
+      "skills": [
+        "SIEM",
+        "Splunk",
+        "Incident Response",
+        "Cybersecurity",
+        "Python",
+        "Linux",
+        "Cloud Security",
+        "Risk Management",
+        "Jira",
+        "Git"
+      ]
+    },
+    {
+      "name": "Henry Clark",
+      "filename": "22_henry_clark.pdf",
+      "title": "Penetration Tester",
+      "years": 5,
+      "group": "security",
+      "skills": [
+        "Penetration Testing",
+        "Application Security",
+        "Cybersecurity",
+        "Python",
+        "Linux",
+        "Cloud Security",
+        "Incident Response",
+        "Risk Management",
+        "Git",
+        "REST APIs"
+      ]
+    },
+    {
+      "name": "Zainab Ali",
+      "filename": "23_zainab_ali.docx",
+      "title": "Governance Risk and Compliance Specialist",
+      "years": 6,
+      "group": "security",
+      "skills": [
+        "Compliance",
+        "Risk Management",
+        "Cybersecurity",
+        "Cloud Security",
+        "Business Analysis",
+        "Jira",
+        "Azure",
+        "AWS",
+        "Incident Response",
+        "Agile"
+      ]
+    },
+    {
+      "name": "Jacob Thompson",
+      "filename": "24_jacob_thompson.txt",
+      "title": "Application Security Engineer",
+      "years": 4,
+      "group": "security",
+      "skills": [
+        "Application Security",
+        "Penetration Testing",
+        "Cybersecurity",
+        "Python",
+        "Java",
+        "REST APIs",
+        "Docker",
+        "Kubernetes",
+        "CI/CD",
+        "Git"
+      ]
+    },
+    {
+      "name": "Grace Lee",
+      "filename": "25_grace_lee.pdf",
+      "title": "Senior Data Engineer",
+      "years": 7,
+      "group": "data",
+      "skills": [
+        "Python",
+        "SQL",
+        "Spark",
+        "Airflow",
+        "ETL",
+        "AWS",
+        "Data Warehousing",
+        "Snowflake",
+        "Docker",
+        "Git",
+        "CI/CD"
+      ]
+    },
+    {
+      "name": "Arjun Menon",
+      "filename": "26_arjun_menon.docx",
+      "title": "Analytics Engineer",
+      "years": 5,
+      "group": "data",
+      "skills": [
+        "SQL",
+        "Python",
+        "dbt",
+        "Snowflake",
+        "ETL",
+        "Data Warehousing",
+        "Airflow",
+        "Tableau",
+        "AWS",
+        "Git",
+        "Statistics"
+      ]
+    },
+    {
+      "name": "Chloe Bernard",
+      "filename": "27_chloe_bernard.txt",
+      "title": "Business Intelligence Analyst",
+      "years": 4,
+      "group": "data",
+      "skills": [
+        "SQL",
+        "Power BI",
+        "Tableau",
+        "Excel",
+        "Statistics",
+        "Business Analysis",
+        "Data Warehousing",
+        "Python",
+        "Agile",
+        "Jira"
+      ]
+    },
+    {
+      "name": "Samuel Green",
+      "filename": "28_samuel_green.pdf",
+      "title": "Database and ETL Developer",
+      "years": 6,
+      "group": "data",
+      "skills": [
+        "SQL",
+        "Python",
+        "ETL",
+        "PostgreSQL",
+        "MySQL",
+        "Data Warehousing",
+        "Airflow",
+        "AWS",
+        "Linux",
+        "Git",
+        "CI/CD"
+      ]
+    },
+    {
+      "name": "Kavya Reddy",
+      "filename": "29_kavya_reddy.docx",
+      "title": "Big Data Engineer",
+      "years": 5,
+      "group": "data",
+      "skills": [
+        "Python",
+        "SQL",
+        "Spark",
+        "ETL",
+        "Airflow",
+        "GCP",
+        "BigQuery",
+        "Data Warehousing",
+        "Docker",
+        "Kubernetes",
+        "Git"
+      ]
+    },
+    {
+      "name": "Daniel White",
+      "filename": "30_daniel_white.txt",
+      "title": "Product Data Analyst",
+      "years": 3,
+      "group": "data",
+      "skills": [
+        "SQL",
+        "Python",
+        "Statistics",
+        "Tableau",
+        "Excel",
+        "Product Management",
+        "Business Analysis",
+        "dbt",
+        "Snowflake",
+        "Agile"
+      ]
+    },
+    {
+      "name": "Hannah Moore",
+      "filename": "31_hannah_moore.pdf",
+      "title": "Senior QA Automation Engineer",
+      "years": 6,
+      "group": "qa",
+      "skills": [
+        "Test Automation",
+        "Selenium",
+        "Playwright",
+        "Python",
+        "Java",
+        "API Testing",
+        "Pytest",
+        "CI/CD",
+        "Docker",
+        "Git",
+        "Agile"
+      ]
+    },
+    {
+      "name": "Vivek Shah",
+      "filename": "32_vivek_shah.docx",
+      "title": "Software Development Engineer in Test",
+      "years": 5,
+      "group": "qa",
+      "skills": [
+        "Test Automation",
+        "Selenium",
+        "Cypress",
+        "Java",
+        "Python",
+        "API Testing",
+        "REST APIs",
+        "Jenkins",
+        "CI/CD",
+        "Git",
+        "Agile"
+      ]
+    },
+    {
+      "name": "Lily Anderson",
+      "filename": "33_lily_anderson.txt",
+      "title": "Quality Assurance Analyst",
+      "years": 3,
+      "group": "qa",
+      "skills": [
+        "Selenium",
+        "API Testing",
+        "Jira",
+        "Agile",
+        "SQL",
+        "Test Automation",
+        "Postman",
+        "Git",
+        "Business Analysis"
+      ]
+    },
+    {
+      "name": "Mohammed Farooq",
+      "filename": "34_mohammed_farooq.pdf",
+      "title": "Technical Product Manager",
+      "years": 8,
+      "group": "qa",
+      "skills": [
+        "Product Management",
+        "Agile",
+        "Jira",
+        "Business Analysis",
+        "SQL",
+        "AWS",
+        "REST APIs",
+        "UX Design",
+        "Git",
+        "Risk Management"
+      ]
+    },
+    {
+      "name": "Emma Taylor",
+      "filename": "35_emma_taylor.docx",
+      "title": "UX Product Designer",
+      "years": 5,
+      "group": "qa",
+      "skills": [
+        "UX Design",
+        "Product Management",
+        "Agile",
+        "Figma",
+        "Business Analysis",
+        "HTML",
+        "CSS",
+        "Jira",
+        "User Research"
+      ]
+    },
+    {
+      "name": "Ryan Cooper",
+      "filename": "36_ryan_cooper.txt",
+      "title": "Senior Business Analyst",
+      "years": 4,
+      "group": "qa",
+      "skills": [
+        "Business Analysis",
+        "SQL",
+        "Jira",
+        "Agile",
+        "Product Management",
+        "Power BI",
+        "Excel",
+        "Risk Management",
+        "REST APIs",
+        "Tableau"
+      ]
+    }
+  ]
+}

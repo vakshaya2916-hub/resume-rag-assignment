@@ -1,0 +1,9 @@
+Cybersecurity Analyst
+
+The security operations team is seeking an analyst to detect, investigate, and communicate security incidents.
+
+Required: 3+ years of professional experience with SIEM and Incident Response.
+Critical skills: Cybersecurity, SIEM, Splunk, Incident Response, Python, Linux, Cloud Security, and Risk Management.
+The analyst will triage alerts, automate evidence collection, document investigations, support threat hunting, and coordinate remediation.
+Preferred: AWS or Azure, Compliance experience, penetration testing awareness, and security certifications.
+Education: Bachelor's degree in cybersecurity, computer science, or equivalent experience.

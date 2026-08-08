@@ -1,0 +1,13 @@
+mode,job_description,precision_at_5,recall_at_10,mrr,ndcg_at_10,latency_ms
+semantic,senior_machine_learning_engineer.txt,1.0,1.0,1.0,1.0,38.524969999798486
+semantic,cloud_devops_engineer.txt,0.8,0.8333333333333334,1.0,0.8829374068620365,11.091345999830082
+semantic,senior_data_engineer.txt,1.0,1.0,1.0,0.9833032486989473,11.337833000197861
+semantic,full_stack_developer.txt,1.0,0.8333333333333334,1.0,0.8922108454754891,11.10708899977908
+semantic,cybersecurity_analyst.txt,1.0,1.0,1.0,1.0,11.360786999830452
+semantic,qa_automation_engineer.txt,0.8,0.8,1.0,0.8539316501572937,11.041311000099086
+hybrid,senior_machine_learning_engineer.txt,1.0,1.0,1.0,1.0,11.293766999642685
+hybrid,cloud_devops_engineer.txt,0.8,1.0,1.0,0.9838048780283076,10.84295500004373
+hybrid,senior_data_engineer.txt,1.0,1.0,1.0,0.9796825595768973,10.916115000327409
+hybrid,full_stack_developer.txt,0.8,1.0,1.0,0.9740298100854945,10.841813999832084
+hybrid,cybersecurity_analyst.txt,1.0,1.0,1.0,1.0,10.938426999928197
+hybrid,qa_automation_engineer.txt,0.8,0.8,1.0,0.8539316501572937,10.975081999731628

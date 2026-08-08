@@ -1,0 +1,28 @@
+Carlos Rivera
+Java Backend Developer
+Mexico City, Mexico | carlos.rivera@example.com | +1 (555) 209-1109
+
+PROFESSIONAL SUMMARY
+Java Backend Developer with 7 years of professional experience who delivers reliable customer-facing software and scalable backend services. Known for practical communication, measurable outcomes, clean documentation, and dependable cross-functional delivery.
+
+TECHNICAL SKILLS
+Java, Spring Boot, REST APIs, Microservices, PostgreSQL, Kafka, Docker, Kubernetes, AWS, Jenkins, Git
+
+PROFESSIONAL EXPERIENCE
+Java Backend Developer | Orbit Software | 2022 - Present
+- Delivered Java services and interfaces used by more than 120,000 monthly users with 99.95% availability.
+- Modernized a legacy platform using Spring Boot, automated tests, and incremental deployment controls.
+- Designed secure REST APIs integrations, improving response time by 36% and reducing production defects.
+
+Java Backend Developer | Maple Commerce | 2019 - 2022
+- Reviewed designs and code, documented trade-offs, and coached team members during Agile delivery.
+- Modernized a legacy platform using Spring Boot, automated tests, and incremental deployment controls.
+
+EDUCATION
+Bachelor's in Software Engineering | Fictional State University
+
+PROJECTS
+Built an end-to-end application using Java, Spring Boot, and REST APIs, including automated tests and deployment documentation.
+
+CERTIFICATIONS
+Oracle Certified Professional Java Developer

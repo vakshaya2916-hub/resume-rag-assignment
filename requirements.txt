@@ -1,0 +1,20 @@
+# Production RAG stack
+chromadb>=1.0.0,<2.0.0
+sentence-transformers>=5.0.0,<6.0.0
+numpy>=2.0.0,<3.0.0
+scikit-learn>=1.5.0,<2.0.0
+
+# Milestone 1 file readers and sample-data generation
+pypdf>=5.9.0,<7.0.0
+python-docx>=1.2.0,<2.0.0
+reportlab>=4.2.0,<5.0.0
+
+# Experimentation notebook and metrics
+pandas>=2.2.0,<3.0.0
+matplotlib>=3.9.0,<4.0.0
+jupyterlab>=4.2.0,<5.0.0
+nbformat>=5.10.0,<6.0.0
+nbclient>=0.10.0,<1.0.0
+
+# Automated tests
+pytest>=8.0.0,<10.0.0

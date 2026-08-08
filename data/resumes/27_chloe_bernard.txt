@@ -1,0 +1,28 @@
+Chloe Bernard
+Business Intelligence Analyst
+Lyon, France | chloe.bernard@example.com | +1 (555) 227-1127
+
+PROFESSIONAL SUMMARY
+Business Intelligence Analyst with 4 years of professional experience who turns operational data into trusted pipelines, analytical models, and decision-ready insights. Known for practical communication, measurable outcomes, clean documentation, and dependable cross-functional delivery.
+
+TECHNICAL SKILLS
+SQL, Power BI, Tableau, Excel, Statistics, Business Analysis, Data Warehousing, Python, Agile, Jira
+
+PROFESSIONAL EXPERIENCE
+Business Intelligence Analyst | DataRiver Solutions | 2023 - Present
+- Built SQL and Power BI pipelines processing more than 40 million records per day with quality checks and lineage.
+- Modeled curated datasets with Tableau, reducing dashboard refresh time by 47% and reconciliation defects by 28%.
+- Partnered with analysts and business owners to define metrics, tests, retention rules, and service expectations.
+
+Business Intelligence Analyst | InsightWorks | 2022 - 2023
+- Implemented monitoring, documentation, and cost controls for cloud data workloads.
+- Modeled curated datasets with Tableau, reducing dashboard refresh time by 47% and reconciliation defects by 28%.
+
+EDUCATION
+Master's in Business Analytics | Fictional State University
+
+PROJECTS
+Created a batch and analytical data platform using SQL, Power BI, and Tableau, including data quality metrics.
+
+CERTIFICATIONS
+Microsoft Power BI Data Analyst

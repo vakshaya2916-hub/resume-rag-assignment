@@ -1,0 +1,822 @@
+{
+  "generated_at": "2026-08-08T14:16:49Z",
+  "backend": "local",
+  "embedder": "offline-hashing-word-bigram",
+  "embedding_dimension": 384,
+  "resume_count": 36,
+  "chunk_count": 252,
+  "candidates": [
+    {
+      "candidate_name": "John Doe",
+      "resume_path": "data/resumes/01_john_doe.pdf",
+      "skills": [
+        "AWS",
+        "Deep Learning",
+        "Docker",
+        "Machine Learning",
+        "MLOps",
+        "Monitoring",
+        "Python",
+        "PyTorch",
+        "scikit-learn",
+        "SQL",
+        "TensorFlow"
+      ],
+      "experience_years": 7.0,
+      "education": [
+        "Master's"
+      ],
+      "email": "john.doe@example.com",
+      "phone": "+1 (555) 201-1101"
+    },
+    {
+      "candidate_name": "Priya Nair",
+      "resume_path": "data/resumes/02_priya_nair.docx",
+      "skills": [
+        "AWS",
+        "Machine Learning",
+        "MLOps",
+        "Monitoring",
+        "NumPy",
+        "Pandas",
+        "Python",
+        "scikit-learn",
+        "SQL",
+        "Statistics",
+        "Tableau",
+        "TensorFlow"
+      ],
+      "experience_years": 5.0,
+      "education": [
+        "Master's"
+      ],
+      "email": "priya.nair@example.com",
+      "phone": "+1 (555) 202-1102"
+    },
+    {
+      "candidate_name": "Miguel Santos",
+      "resume_path": "data/resumes/03_miguel_santos.txt",
+      "skills": [
+        "Docker",
+        "FastAPI",
+        "GCP",
+        "Generative AI",
+        "Machine Learning",
+        "Monitoring",
+        "NLP",
+        "Python",
+        "PyTorch",
+        "SQL",
+        "TensorFlow"
+      ],
+      "experience_years": 4.0,
+      "education": [
+        "Master's"
+      ],
+      "email": "miguel.santos@example.com",
+      "phone": "+1 (555) 203-1103"
+    },
+    {
+      "candidate_name": "Sarah Chen",
+      "resume_path": "data/resumes/04_sarah_chen.pdf",
+      "skills": [
+        "AWS",
+        "Computer Vision",
+        "Deep Learning",
+        "Docker",
+        "Machine Learning",
+        "MLOps",
+        "Monitoring",
+        "NumPy",
+        "Python",
+        "PyTorch",
+        "TensorFlow"
+      ],
+      "experience_years": 6.0,
+      "education": [
+        "Master's"
+      ],
+      "email": "sarah.chen@example.com",
+      "phone": "+1 (555) 204-1104"
+    },
+    {
+      "candidate_name": "Ahmed Khan",
+      "resume_path": "data/resumes/05_ahmed_khan.docx",
+      "skills": [
+        "Azure",
+        "Deep Learning",
+        "Docker",
+        "FastAPI",
+        "Generative AI",
+        "Git",
+        "Machine Learning",
+        "Monitoring",
+        "NLP",
+        "Python",
+        "PyTorch"
+      ],
+      "experience_years": 3.0,
+      "education": [
+        "PhD",
+        "Associate"
+      ],
+      "email": "ahmed.khan@example.com",
+      "phone": "+1 (555) 205-1105"
+    },
+    {
+      "candidate_name": "Emily Johnson",
+      "resume_path": "data/resumes/06_emily_johnson.txt",
+      "skills": [
+        "Business Analysis",
+        "Excel",
+        "Git",
+        "Monitoring",
+        "Pandas",
+        "Power BI",
+        "Python",
+        "SQL",
+        "Statistics",
+        "Tableau"
+      ],
+      "experience_years": 2.0,
+      "education": [
+        "Bachelor's"
+      ],
+      "email": "emily.johnson@example.com",
+      "phone": "+1 (555) 206-1106"
+    },
+    {
+      "candidate_name": "David Kim",
+      "resume_path": "data/resumes/07_david_kim.pdf",
+      "skills": [
+        "Agile",
+        "AWS",
+        "CI/CD",
+        "Django",
+        "Docker",
+        "FastAPI",
+        "Kubernetes",
+        "Microservices",
+        "PostgreSQL",
+        "Python",
+        "Redis"
+      ],
+      "experience_years": 8.0,
+      "education": [
+        "Bachelor's",
+        "Associate"
+      ],
+      "email": "david.kim@example.com",
+      "phone": "+1 (555) 207-1107"
+    },
+    {
+      "candidate_name": "Aisha Patel",
+      "resume_path": "data/resumes/08_aisha_patel.docx",
+      "skills": [
+        "Agile",
+        "Docker",
+        "FastAPI",
+        "Git",
+        "GitHub Actions",
+        "JavaScript",
+        "Node.js",
+        "PostgreSQL",
+        "Python",
+        "React",
+        "TypeScript"
+      ],
+      "experience_years": 5.0,
+      "education": [
+        "Bachelor's"
+      ],
+      "email": "aisha.patel@example.com",
+      "phone": "+1 (555) 208-1108"
+    },
+    {
+      "candidate_name": "Carlos Rivera",
+      "resume_path": "data/resumes/09_carlos_rivera.txt",
+      "skills": [
+        "Agile",
+        "AWS",
+        "Docker",
+        "Git",
+        "Java",
+        "Jenkins",
+        "Kubernetes",
+        "Microservices",
+        "PostgreSQL",
+        "Spring Boot"
+      ],
+      "experience_years": 7.0,
+      "education": [
+        "Bachelor's"
+      ],
+      "email": "carlos.rivera@example.com",
+      "phone": "+1 (555) 209-1109"
+    },
+    {
+      "candidate_name": "Sophia Martin",
+      "resume_path": "data/resumes/10_sophia_martin.pdf",
+      "skills": [
+        "Agile",
+        "CSS",
+        "Cypress",
+        "Git",
+        "GraphQL",
+        "HTML",
+        "JavaScript",
+        "React",
+        "TypeScript",
+        "UX Design"
+      ],
+      "experience_years": 4.0,
+      "education": [
+        "Bachelor's"
+      ],
+      "email": "sophia.martin@example.com",
+      "phone": "+1 (555) 210-1110"
+    },
+    {
+      "candidate_name": "Noah Williams",
+      "resume_path": "data/resumes/11_noah_williams.docx",
+      "skills": [
+        "Agile",
+        "Azure",
+        "C#",
+        "CI/CD",
+        "Docker",
+        "Git",
+        "Kubernetes",
+        "Microservices",
+        "PostgreSQL",
+        "SQL"
+      ],
+      "experience_years": 6.0,
+      "education": [
+        "Bachelor's",
+        "Associate"
+      ],
+      "email": "noah.williams@example.com",
+      "phone": "+1 (555) 211-1111"
+    },
+    {
+      "candidate_name": "Meera Iyer",
+      "resume_path": "data/resumes/12_meera_iyer.txt",
+      "skills": [
+        "Agile",
+        "Android",
+        "Flutter",
+        "Git",
+        "iOS",
+        "JavaScript",
+        "React",
+        "React Native",
+        "UX Design"
+      ],
+      "experience_years": 5.0,
+      "education": [
+        "Bachelor's",
+        "Associate"
+      ],
+      "email": "meera.iyer@example.com",
+      "phone": "+1 (555) 212-1112"
+    },
+    {
+      "candidate_name": "Liam Brown",
+      "resume_path": "data/resumes/13_liam_brown.pdf",
+      "skills": [
+        "Ansible",
+        "AWS",
+        "CI/CD",
+        "Docker",
+        "Git",
+        "Jenkins",
+        "Kubernetes",
+        "Linux",
+        "Monitoring",
+        "Python",
+        "Terraform"
+      ],
+      "experience_years": 7.0,
+      "education": [
+        "Bachelor's"
+      ],
+      "email": "liam.brown@example.com",
+      "phone": "+1 (555) 213-1113"
+    },
+    {
+      "candidate_name": "Rohan Gupta",
+      "resume_path": "data/resumes/14_rohan_gupta.docx",
+      "skills": [
+        "Ansible",
+        "Azure",
+        "CI/CD",
+        "Docker",
+        "Git",
+        "GitHub Actions",
+        "Kubernetes",
+        "Linux",
+        "Monitoring",
+        "Python",
+        "Terraform"
+      ],
+      "experience_years": 5.0,
+      "education": [
+        "Bachelor's"
+      ],
+      "email": "rohan.gupta@example.com",
+      "phone": "+1 (555) 214-1114"
+    },
+    {
+      "candidate_name": "Isabella Rossi",
+      "resume_path": "data/resumes/15_isabella_rossi.txt",
+      "skills": [
+        "CI/CD",
+        "Docker",
+        "GCP",
+        "Git",
+        "Incident Response",
+        "Kubernetes",
+        "Linux",
+        "Monitoring",
+        "Python",
+        "SRE",
+        "Terraform"
+      ],
+      "experience_years": 6.0,
+      "education": [
+        "Master's"
+      ],
+      "email": "isabella.rossi@example.com",
+      "phone": "+1 (555) 215-1115"
+    },
+    {
+      "candidate_name": "Ethan Miller",
+      "resume_path": "data/resumes/16_ethan_miller.pdf",
+      "skills": [
+        "AWS",
+        "Azure",
+        "CI/CD",
+        "Docker",
+        "Git",
+        "GitHub Actions",
+        "Kubernetes",
+        "Linux",
+        "Monitoring",
+        "Python",
+        "Terraform"
+      ],
+      "experience_years": 8.0,
+      "education": [
+        "Bachelor's"
+      ],
+      "email": "ethan.miller@example.com",
+      "phone": "+1 (555) 216-1116"
+    },
+    {
+      "candidate_name": "Fatima Zahra",
+      "resume_path": "data/resumes/17_fatima_zahra.docx",
+      "skills": [
+        "Ansible",
+        "AWS",
+        "Azure",
+        "CI/CD",
+        "Cybersecurity",
+        "Docker",
+        "Git",
+        "Linux",
+        "Monitoring",
+        "Python"
+      ],
+      "experience_years": 4.0,
+      "education": [
+        "Bachelor's"
+      ],
+      "email": "fatima.zahra@example.com",
+      "phone": "+1 (555) 217-1117"
+    },
+    {
+      "candidate_name": "Lucas Silva",
+      "resume_path": "data/resumes/18_lucas_silva.txt",
+      "skills": [
+        "AWS",
+        "Azure",
+        "CI/CD",
+        "Docker",
+        "Git",
+        "Incident Response",
+        "Jira",
+        "Linux",
+        "Monitoring",
+        "Python",
+        "Terraform"
+      ],
+      "experience_years": 3.0,
+      "education": [
+        "Bachelor's"
+      ],
+      "email": "lucas.silva@example.com",
+      "phone": "+1 (555) 218-1118"
+    },
+    {
+      "candidate_name": "Olivia Davis",
+      "resume_path": "data/resumes/19_olivia_davis.pdf",
+      "skills": [
+        "AWS",
+        "Cloud Security",
+        "Compliance",
+        "Cybersecurity",
+        "Incident Response",
+        "Linux",
+        "Python",
+        "Risk Management",
+        "SIEM",
+        "Splunk"
+      ],
+      "experience_years": 6.0,
+      "education": [
+        "Bachelor's"
+      ],
+      "email": "olivia.davis@example.com",
+      "phone": "+1 (555) 219-1119"
+    },
+    {
+      "candidate_name": "Benjamin Wilson",
+      "resume_path": "data/resumes/20_benjamin_wilson.docx",
+      "skills": [
+        "AWS",
+        "Azure",
+        "Cloud Security",
+        "Compliance",
+        "Cybersecurity",
+        "Incident Response",
+        "Python",
+        "Risk Management",
+        "SIEM",
+        "Terraform"
+      ],
+      "experience_years": 7.0,
+      "education": [
+        "Master's"
+      ],
+      "email": "benjamin.wilson@example.com",
+      "phone": "+1 (555) 220-1120"
+    },
+    {
+      "candidate_name": "Nandini Rao",
+      "resume_path": "data/resumes/21_nandini_rao.txt",
+      "skills": [
+        "Cloud Security",
+        "Cybersecurity",
+        "Git",
+        "Incident Response",
+        "Jira",
+        "Linux",
+        "Python",
+        "Risk Management",
+        "SIEM",
+        "Splunk"
+      ],
+      "experience_years": 3.0,
+      "education": [
+        "Bachelor's"
+      ],
+      "email": "nandini.rao@example.com",
+      "phone": "+1 (555) 221-1121"
+    },
+    {
+      "candidate_name": "Henry Clark",
+      "resume_path": "data/resumes/22_henry_clark.pdf",
+      "skills": [
+        "Application Security",
+        "Cloud Security",
+        "Cybersecurity",
+        "Git",
+        "Incident Response",
+        "Linux",
+        "Penetration Testing",
+        "Python",
+        "Risk Management"
+      ],
+      "experience_years": 5.0,
+      "education": [
+        "Bachelor's"
+      ],
+      "email": "henry.clark@example.com",
+      "phone": "+1 (555) 222-1122"
+    },
+    {
+      "candidate_name": "Zainab Ali",
+      "resume_path": "data/resumes/23_zainab_ali.docx",
+      "skills": [
+        "Agile",
+        "AWS",
+        "Azure",
+        "Business Analysis",
+        "Cloud Security",
+        "Compliance",
+        "Cybersecurity",
+        "Incident Response",
+        "Jira",
+        "Risk Management"
+      ],
+      "experience_years": 6.0,
+      "education": [
+        "Master's"
+      ],
+      "email": "zainab.ali@example.com",
+      "phone": "+1 (555) 223-1123"
+    },
+    {
+      "candidate_name": "Jacob Thompson",
+      "resume_path": "data/resumes/24_jacob_thompson.txt",
+      "skills": [
+        "Application Security",
+        "CI/CD",
+        "Cybersecurity",
+        "Docker",
+        "Git",
+        "Java",
+        "Kubernetes",
+        "Penetration Testing",
+        "Python"
+      ],
+      "experience_years": 4.0,
+      "education": [
+        "Bachelor's"
+      ],
+      "email": "jacob.thompson@example.com",
+      "phone": "+1 (555) 224-1124"
+    },
+    {
+      "candidate_name": "Grace Lee",
+      "resume_path": "data/resumes/25_grace_lee.pdf",
+      "skills": [
+        "Airflow",
+        "AWS",
+        "CI/CD",
+        "Data Warehousing",
+        "Docker",
+        "ETL",
+        "Git",
+        "Monitoring",
+        "Python",
+        "Snowflake",
+        "Spark",
+        "SQL"
+      ],
+      "experience_years": 7.0,
+      "education": [
+        "Master's"
+      ],
+      "email": "grace.lee@example.com",
+      "phone": "+1 (555) 225-1125"
+    },
+    {
+      "candidate_name": "Arjun Menon",
+      "resume_path": "data/resumes/26_arjun_menon.docx",
+      "skills": [
+        "Airflow",
+        "AWS",
+        "Data Warehousing",
+        "dbt",
+        "ETL",
+        "Git",
+        "Monitoring",
+        "Python",
+        "Snowflake",
+        "SQL",
+        "Statistics",
+        "Tableau"
+      ],
+      "experience_years": 5.0,
+      "education": [
+        "Bachelor's"
+      ],
+      "email": "arjun.menon@example.com",
+      "phone": "+1 (555) 226-1126"
+    },
+    {
+      "candidate_name": "Chloe Bernard",
+      "resume_path": "data/resumes/27_chloe_bernard.txt",
+      "skills": [
+        "Agile",
+        "Business Analysis",
+        "Data Warehousing",
+        "Excel",
+        "Jira",
+        "Monitoring",
+        "Power BI",
+        "Python",
+        "SQL",
+        "Statistics",
+        "Tableau"
+      ],
+      "experience_years": 4.0,
+      "education": [
+        "Master's"
+      ],
+      "email": "chloe.bernard@example.com",
+      "phone": "+1 (555) 227-1127"
+    },
+    {
+      "candidate_name": "Samuel Green",
+      "resume_path": "data/resumes/28_samuel_green.pdf",
+      "skills": [
+        "Airflow",
+        "AWS",
+        "CI/CD",
+        "Data Warehousing",
+        "ETL",
+        "Git",
+        "Linux",
+        "Monitoring",
+        "MySQL",
+        "PostgreSQL",
+        "Python",
+        "SQL"
+      ],
+      "experience_years": 6.0,
+      "education": [
+        "Bachelor's",
+        "Associate"
+      ],
+      "email": "samuel.green@example.com",
+      "phone": "+1 (555) 228-1128"
+    },
+    {
+      "candidate_name": "Kavya Reddy",
+      "resume_path": "data/resumes/29_kavya_reddy.docx",
+      "skills": [
+        "Airflow",
+        "BigQuery",
+        "Data Warehousing",
+        "Docker",
+        "ETL",
+        "GCP",
+        "Git",
+        "Kubernetes",
+        "Monitoring",
+        "Python",
+        "Spark",
+        "SQL"
+      ],
+      "experience_years": 5.0,
+      "education": [
+        "Master's"
+      ],
+      "email": "kavya.reddy@example.com",
+      "phone": "+1 (555) 229-1129"
+    },
+    {
+      "candidate_name": "Daniel White",
+      "resume_path": "data/resumes/30_daniel_white.txt",
+      "skills": [
+        "Agile",
+        "Business Analysis",
+        "dbt",
+        "Excel",
+        "Monitoring",
+        "Product Management",
+        "Python",
+        "Snowflake",
+        "SQL",
+        "Statistics",
+        "Tableau"
+      ],
+      "experience_years": 3.0,
+      "education": [
+        "Bachelor's"
+      ],
+      "email": "daniel.white@example.com",
+      "phone": "+1 (555) 230-1130"
+    },
+    {
+      "candidate_name": "Hannah Moore",
+      "resume_path": "data/resumes/31_hannah_moore.pdf",
+      "skills": [
+        "Agile",
+        "API Testing",
+        "CI/CD",
+        "Docker",
+        "Git",
+        "Java",
+        "Playwright",
+        "Pytest",
+        "Python",
+        "Selenium",
+        "Test Automation"
+      ],
+      "experience_years": 6.0,
+      "education": [
+        "Bachelor's"
+      ],
+      "email": "hannah.moore@example.com",
+      "phone": "+1 (555) 231-1131"
+    },
+    {
+      "candidate_name": "Vivek Shah",
+      "resume_path": "data/resumes/32_vivek_shah.docx",
+      "skills": [
+        "Agile",
+        "API Testing",
+        "CI/CD",
+        "Cypress",
+        "Git",
+        "Java",
+        "Jenkins",
+        "Python",
+        "Selenium",
+        "Test Automation"
+      ],
+      "experience_years": 5.0,
+      "education": [
+        "Bachelor's"
+      ],
+      "email": "vivek.shah@example.com",
+      "phone": "+1 (555) 232-1132"
+    },
+    {
+      "candidate_name": "Lily Anderson",
+      "resume_path": "data/resumes/33_lily_anderson.txt",
+      "skills": [
+        "Agile",
+        "API Testing",
+        "Business Analysis",
+        "Git",
+        "Jira",
+        "Selenium",
+        "SQL",
+        "Test Automation"
+      ],
+      "experience_years": 3.0,
+      "education": [
+        "Bachelor's"
+      ],
+      "email": "lily.anderson@example.com",
+      "phone": "+1 (555) 233-1133"
+    },
+    {
+      "candidate_name": "Mohammed Farooq",
+      "resume_path": "data/resumes/34_mohammed_farooq.pdf",
+      "skills": [
+        "Agile",
+        "AWS",
+        "Business Analysis",
+        "Git",
+        "Jira",
+        "Product Management",
+        "Risk Management",
+        "SQL",
+        "UX Design"
+      ],
+      "experience_years": 8.0,
+      "education": [
+        "MBA"
+      ],
+      "email": "mohammed.farooq@example.com",
+      "phone": "+1 (555) 234-1134"
+    },
+    {
+      "candidate_name": "Emma Taylor",
+      "resume_path": "data/resumes/35_emma_taylor.docx",
+      "skills": [
+        "Agile",
+        "Business Analysis",
+        "CSS",
+        "HTML",
+        "Jira",
+        "Product Management",
+        "UX Design"
+      ],
+      "experience_years": 5.0,
+      "education": [
+        "Bachelor's"
+      ],
+      "email": "emma.taylor@example.com",
+      "phone": "+1 (555) 235-1135"
+    },
+    {
+      "candidate_name": "Ryan Cooper",
+      "resume_path": "data/resumes/36_ryan_cooper.txt",
+      "skills": [
+        "Agile",
+        "Business Analysis",
+        "Excel",
+        "Jira",
+        "Power BI",
+        "Product Management",
+        "Risk Management",
+        "SQL",
+        "Tableau"
+      ],
+      "experience_years": 4.0,
+      "education": [
+        "Master's"
+      ],
+      "email": "ryan.cooper@example.com",
+      "phone": "+1 (555) 236-1136"
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,121 @@
+{
+  "job_description": "QA Automation Engineer\n\nWe need an engineer to expand automated regression coverage for web services and user interfaces.\n\nRequired: 4+ years of professional experience with Test Automation and Selenium.\nCritical skills: Test Automation, Selenium, Playwright, Python, Java, API Testing, Pytest, CI/CD, Git, and Agile.\nThe role designs maintainable test frameworks, validates REST APIs, improves pipeline feedback, and investigates release risks.\nPreferred: Cypress, Docker, Jenkins, performance testing, and ISTQB certification.\nEducation: Bachelor's degree in computer science or equivalent practical experience.",
+  "top_matches": [
+    {
+      "candidate_name": "Hannah Moore",
+      "resume_path": "data/resumes/31_hannah_moore.pdf",
+      "match_score": 95,
+      "matched_skills": [
+        "Agile",
+        "API Testing",
+        "CI/CD",
+        "Docker",
+        "Git",
+        "Java",
+        "Playwright",
+        "Pytest",
+        "Python",
+        "Selenium",
+        "Test Automation"
+      ],
+      "relevant_excerpts": [
+        "Skills Test Automation, Selenium, Playwright, Python, Java, API Testing, Pytest, CI/CD, Docker, Git, Agile",
+        "Certifications ISTQB Test Automation Engineer",
+        "Experience Senior QA Automation Engineer | QualityFirst Digital | 2022 - Present ● Created Test Automation workflows that increased release coverage and shortened regression cycles by 39%. ● Used Selenium and Playwright to identify high-risk scenarios, clarif…"
+      ],
+      "reasoning": "Matched 11 of 13 critical skills: Agile, API Testing, CI/CD, Docker, Git, Java, Playwright, Pytest. The candidate reports 6 years of experience and meets the 4-year minimum. Strongest evidence appears in Skills, Certifications, Experience sections. Semantic relevance 43%.",
+      "matched_sections": [
+        "Skills",
+        "Certifications",
+        "Experience"
+      ],
+      "experience_years": 6.0,
+      "education": [
+        "Bachelor's"
+      ],
+      "score_breakdown": {
+        "semantic": 100.0,
+        "keyword": 88.0,
+        "experience": 100.0,
+        "education": 100.0
+      },
+      "requirement_failures": []
+    },
+    {
+      "candidate_name": "Vivek Shah",
+      "resume_path": "data/resumes/32_vivek_shah.docx",
+      "match_score": 85,
+      "matched_skills": [
+        "Agile",
+        "API Testing",
+        "CI/CD",
+        "Cypress",
+        "Git",
+        "Java",
+        "Jenkins",
+        "Python",
+        "Selenium",
+        "Test Automation"
+      ],
+      "relevant_excerpts": [
+        "Skills Test Automation, Selenium, Cypress, Java, Python, API Testing, REST APIs, Jenkins, CI/CD, Git, Agile",
+        "Experience Software Development Engineer in Test | QualityFirst Digital | 2023 - Present Created Test Automation workflows that increased release coverage and shortened regression cycles by 39%. Used Selenium and Cypress to identify high-risk scenarios, clari…",
+        "Projects Delivered a portfolio case study using Test Automation, Selenium, and Cypress, with objectives, evidence, and measured outcomes."
+      ],
+      "reasoning": "Matched 10 of 13 critical skills: Agile, API Testing, CI/CD, Cypress, Git, Java, Jenkins, Python. The candidate reports 5 years of experience and meets the 4-year minimum. Strongest evidence appears in Skills, Experience, Projects sections. Semantic relevance 38%.",
+      "matched_sections": [
+        "Skills",
+        "Experience",
+        "Projects"
+      ],
+      "experience_years": 5.0,
+      "education": [
+        "Bachelor's"
+      ],
+      "score_breakdown": {
+        "semantic": 81.68,
+        "keyword": 82.0,
+        "experience": 100.0,
+        "education": 100.0
+      },
+      "requirement_failures": []
+    }
+  ],
+  "requirements": {
+    "critical_skills": [
+      "Agile",
+      "API Testing",
+      "CI/CD",
+      "Cypress",
+      "Docker",
+      "Git",
+      "Java",
+      "Jenkins",
+      "Playwright",
+      "Pytest",
+      "Python",
+      "Selenium",
+      "Test Automation"
+    ],
+    "must_have_skills": [
+      "Selenium",
+      "Test Automation"
+    ],
+    "preferred_skills": [
+      "Cypress",
+      "Docker",
+      "Jenkins"
+    ],
+    "minimum_experience_years": 4.0,
+    "skill_year_requirements": {
+      "Selenium": 4.0,
+      "Test Automation": 4.0
+    },
+    "required_education": "Bachelor's"
+  },
+  "search_mode": "hybrid",
+  "must_have_filter_enabled": true,
+  "candidate_pool_size": 36,
+  "filtered_candidate_count": 34,
+  "retrieval_latency_ms": 36.28
+}

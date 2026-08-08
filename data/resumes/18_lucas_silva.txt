@@ -1,0 +1,28 @@
+Lucas Silva
+Cloud Support Engineer
+São Paulo, Brazil | lucas.silva@example.com | +1 (555) 218-1118
+
+PROFESSIONAL SUMMARY
+Cloud Support Engineer with 3 years of professional experience who automates cloud infrastructure and improves platform reliability, security, and developer experience. Known for practical communication, measurable outcomes, clean documentation, and dependable cross-functional delivery.
+
+TECHNICAL SKILLS
+AWS, Azure, Linux, Docker, Python, Terraform, Incident Response, Monitoring, Git, Jira
+
+PROFESSIONAL EXPERIENCE
+Cloud Support Engineer | CloudBridge Systems | 2024 - Present
+- Automated multi-environment infrastructure with AWS and Azure, reducing provisioning time from days to under one hour.
+- Operated container platforms using Linux, capacity planning, monitoring, and safe release practices.
+- Improved CI/CD reliability and reduced failed deployments by 42% through policy checks and reusable pipelines.
+
+Cloud Support Engineer | Nimbus Platforms | 2023 - 2024
+- Led incident reviews and implemented measurable reliability actions across Linux and cloud services.
+- Operated container platforms using Linux, capacity planning, monitoring, and safe release practices.
+
+EDUCATION
+Bachelor's in Information Technology | Fictional State University
+
+PROJECTS
+Created an infrastructure-as-code reference platform using AWS, Azure, and Linux with dashboards and runbooks.
+
+CERTIFICATIONS
+AWS Certified SysOps Administrator

@@ -1,0 +1,28 @@
+Isabella Rossi
+Site Reliability Engineer
+Milan, Italy | isabella.rossi@example.com | +1 (555) 215-1115
+
+PROFESSIONAL SUMMARY
+Site Reliability Engineer with 6 years of professional experience who automates cloud infrastructure and improves platform reliability, security, and developer experience. Known for practical communication, measurable outcomes, clean documentation, and dependable cross-functional delivery.
+
+TECHNICAL SKILLS
+GCP, Kubernetes, Terraform, Docker, SRE, Python, Linux, CI/CD, Monitoring, Incident Response, Git
+
+PROFESSIONAL EXPERIENCE
+Site Reliability Engineer | CloudBridge Systems | 2022 - Present
+- Automated multi-environment infrastructure with GCP and Kubernetes, reducing provisioning time from days to under one hour.
+- Operated container platforms using Terraform, capacity planning, monitoring, and safe release practices.
+- Improved CI/CD reliability and reduced failed deployments by 42% through policy checks and reusable pipelines.
+
+Site Reliability Engineer | Nimbus Platforms | 2020 - 2022
+- Led incident reviews and implemented measurable reliability actions across Linux and cloud services.
+- Operated container platforms using Terraform, capacity planning, monitoring, and safe release practices.
+
+EDUCATION
+Master's in Computer Engineering | Fictional State University
+
+PROJECTS
+Created an infrastructure-as-code reference platform using GCP, Kubernetes, and Terraform with dashboards and runbooks.
+
+CERTIFICATIONS
+Google Professional Cloud DevOps Engineer

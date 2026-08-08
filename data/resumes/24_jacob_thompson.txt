@@ -1,0 +1,28 @@
+Jacob Thompson
+Application Security Engineer
+Raleigh, NC | jacob.thompson@example.com | +1 (555) 224-1124
+
+PROFESSIONAL SUMMARY
+Application Security Engineer with 4 years of professional experience who protects systems through detection, investigation, secure design, and risk-based controls. Known for practical communication, measurable outcomes, clean documentation, and dependable cross-functional delivery.
+
+TECHNICAL SKILLS
+Application Security, Penetration Testing, Cybersecurity, Python, Java, REST APIs, Docker, Kubernetes, CI/CD, Git
+
+PROFESSIONAL EXPERIENCE
+Application Security Engineer | Sentinel Defense | 2023 - Present
+- Investigated security events with Application Security and Penetration Testing, reducing mean time to contain incidents by 34%.
+- Automated evidence collection and control validation using Cybersecurity, improving audit readiness and analyst capacity.
+- Performed threat modeling and risk assessments for cloud and application changes before production release.
+
+Application Security Engineer | TrustWave Consulting | 2022 - 2023
+- Produced incident reports, remediation plans, and practical security guidance for engineering stakeholders.
+- Automated evidence collection and control validation using Cybersecurity, improving audit readiness and analyst capacity.
+
+EDUCATION
+Bachelor's in Software Engineering | Fictional State University
+
+PROJECTS
+Developed a security detection and response lab using Application Security, Penetration Testing, and Cybersecurity with repeatable investigation playbooks.
+
+CERTIFICATIONS
+GIAC Web Application Penetration Tester

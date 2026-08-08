@@ -1,0 +1,9 @@
+Full Stack Developer
+
+We are building a modern web platform and need an engineer comfortable across frontend and backend delivery.
+
+Required: 4+ years of professional experience with React, TypeScript, and REST APIs.
+Critical skills: React, TypeScript, JavaScript, REST APIs, Node.js, Python, PostgreSQL, Git, and Agile.
+Responsibilities include accessible interfaces, API integration, automated tests, performance improvements, and production support.
+Preferred: FastAPI, GraphQL, Docker, CI/CD, Cypress, and cloud deployment experience.
+Education: Bachelor's degree or equivalent software engineering experience.

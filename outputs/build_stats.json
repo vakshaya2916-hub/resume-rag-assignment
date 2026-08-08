@@ -1,0 +1,13 @@
+{
+  "success": true,
+  "resumes_discovered": 36,
+  "resumes_indexed": 36,
+  "chunks_indexed": 252,
+  "vector_count": 252,
+  "backend": "local",
+  "embedder": "offline-hashing-word-bigram",
+  "embedding_dimension": 384,
+  "build_time_ms": 420.4,
+  "manifest_path": "/mnt/data/resume_rag_assignment/data/candidate_metadata.json",
+  "errors": []
+}

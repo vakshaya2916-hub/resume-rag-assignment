@@ -1,0 +1,28 @@
+Miguel Santos
+NLP Engineer
+Madrid, Spain | miguel.santos@example.com | +1 (555) 203-1103
+
+PROFESSIONAL SUMMARY
+NLP Engineer with 4 years of professional experience who builds data-driven products from experimentation through monitored production deployment. Known for practical communication, measurable outcomes, clean documentation, and dependable cross-functional delivery.
+
+TECHNICAL SKILLS
+Python, NLP, Generative AI, Machine Learning, PyTorch, TensorFlow, FastAPI, Docker, GCP, SQL
+
+PROFESSIONAL EXPERIENCE
+NLP Engineer | Northstar AI | 2023 - Present
+- Designed and deployed Python solutions that improved model quality by 18% while reducing inference latency by 31%.
+- Built reproducible NLP pipelines with automated validation, versioning, monitoring, and rollback controls.
+- Partnered with product and data teams to translate ambiguous requirements into measurable experiments and production APIs.
+
+NLP Engineer | BluePeak Analytics | 2022 - 2023
+- Mentored engineers on testing, documentation, responsible model evaluation, and operational readiness.
+- Built reproducible NLP pipelines with automated validation, versioning, monitoring, and rollback controls.
+
+EDUCATION
+Master's in Artificial Intelligence | Fictional State University
+
+PROJECTS
+Created a production portfolio project combining Python, NLP, and Generative AI with documented evaluation metrics.
+
+CERTIFICATIONS
+Google Professional Machine Learning Engineer

@@ -1,0 +1,155 @@
+{
+  "job_description": "Senior Machine Learning Engineer\n\nWe are hiring a Senior Machine Learning Engineer to build, deploy, and monitor predictive services for customer-facing products.\n\nRequired: 5+ years of professional experience with Python and Machine Learning.\nCritical skills: Python, Machine Learning, SQL, MLOps, Docker, and either TensorFlow or PyTorch.\nThe engineer will create training pipelines, production APIs, model evaluation, monitoring, and cloud deployment workflows.\nPreferred: AWS, Deep Learning, Generative AI, FastAPI, and experience mentoring engineers.\nEducation: Bachelor's degree in computer science, data science, engineering, or a related field.",
+  "top_matches": [
+    {
+      "candidate_name": "John Doe",
+      "resume_path": "data/resumes/01_john_doe.pdf",
+      "match_score": 95,
+      "matched_skills": [
+        "AWS",
+        "Deep Learning",
+        "Docker",
+        "Machine Learning",
+        "MLOps",
+        "Monitoring",
+        "Python",
+        "PyTorch",
+        "SQL",
+        "TensorFlow"
+      ],
+      "relevant_excerpts": [
+        "Experience Senior Machine Learning Engineer | Northstar AI | 2022 - Present ● Designed and deployed Python solutions that improved model quality by 18% while reducing inference latency by 31%. ● Built reproducible Machine Learning pipelines with automated val…",
+        "Skills Python, Machine Learning, Deep Learning, TensorFlow, PyTorch, scikit-learn, SQL, AWS, MLOps, Docker",
+        "Projects Created a production portfolio project combining Python, Machine Learning, and Deep Learning with documented evaluation metrics."
+      ],
+      "reasoning": "Matched 10 of 12 critical skills: AWS, Deep Learning, Docker, Machine Learning, MLOps, Monitoring, Python, PyTorch. The candidate reports 7 years of experience and meets the 5-year minimum. Strongest evidence appears in Experience, Skills, Projects sections. Semantic relevance 47%.",
+      "matched_sections": [
+        "Experience",
+        "Skills",
+        "Projects"
+      ],
+      "experience_years": 7.0,
+      "education": [
+        "Master's"
+      ],
+      "score_breakdown": {
+        "semantic": 100.0,
+        "keyword": 87.0,
+        "experience": 100.0,
+        "education": 100.0
+      },
+      "requirement_failures": []
+    },
+    {
+      "candidate_name": "Sarah Chen",
+      "resume_path": "data/resumes/04_sarah_chen.pdf",
+      "match_score": 74,
+      "matched_skills": [
+        "AWS",
+        "Deep Learning",
+        "Docker",
+        "Machine Learning",
+        "MLOps",
+        "Monitoring",
+        "Python",
+        "PyTorch",
+        "TensorFlow"
+      ],
+      "relevant_excerpts": [
+        "Skills Python, Computer Vision, Deep Learning, Machine Learning, PyTorch, TensorFlow, NumPy, Docker, AWS, MLOps",
+        "Experience Computer Vision Engineer | Northstar AI | 2022 - Present ● Designed and deployed Python solutions that improved model quality by 18% while reducing inference latency by 31%. ● Built reproducible Computer Vision pipelines with automated validation,…",
+        "Projects Created a production portfolio project combining Python, Computer Vision, and Deep Learning with documented evaluation metrics."
+      ],
+      "reasoning": "Matched 9 of 12 critical skills: AWS, Deep Learning, Docker, Machine Learning, MLOps, Monitoring, Python, PyTorch. The candidate reports 6 years of experience and meets the 5-year minimum. Strongest evidence appears in Skills, Experience, Projects sections. Semantic relevance 34%.",
+      "matched_sections": [
+        "Skills",
+        "Experience",
+        "Projects"
+      ],
+      "experience_years": 6.0,
+      "education": [
+        "Master's"
+      ],
+      "score_breakdown": {
+        "semantic": 58.74,
+        "keyword": 80.05,
+        "experience": 100.0,
+        "education": 100.0
+      },
+      "requirement_failures": []
+    },
+    {
+      "candidate_name": "Priya Nair",
+      "resume_path": "data/resumes/02_priya_nair.docx",
+      "match_score": 72,
+      "matched_skills": [
+        "AWS",
+        "Machine Learning",
+        "MLOps",
+        "Monitoring",
+        "Python",
+        "SQL",
+        "TensorFlow"
+      ],
+      "relevant_excerpts": [
+        "Projects Created a production portfolio project combining Python, Machine Learning, and Statistics with documented evaluation metrics.",
+        "Experience Data Scientist | Northstar AI | 2023 - Present Designed and deployed Python solutions that improved model quality by 18% while reducing inference latency by 31%. Built reproducible Machine Learning pipelines with automated validation, versioning, m…",
+        "Skills Python, Machine Learning, Statistics, Pandas, NumPy, scikit-learn, SQL, Tableau, AWS, MLOps"
+      ],
+      "reasoning": "Matched 7 of 12 critical skills: AWS, Machine Learning, MLOps, Monitoring, Python, SQL, TensorFlow. The candidate reports 5 years of experience and meets the 5-year minimum. Strongest evidence appears in Projects, Experience, Skills sections. Semantic relevance 37%.",
+      "matched_sections": [
+        "Projects",
+        "Experience",
+        "Skills"
+      ],
+      "experience_years": 5.0,
+      "education": [
+        "Master's"
+      ],
+      "score_breakdown": {
+        "semantic": 68.39,
+        "keyword": 63.82,
+        "experience": 100.0,
+        "education": 100.0
+      },
+      "requirement_failures": []
+    }
+  ],
+  "requirements": {
+    "critical_skills": [
+      "AWS",
+      "Deep Learning",
+      "Docker",
+      "FastAPI",
+      "Generative AI",
+      "Machine Learning",
+      "MLOps",
+      "Monitoring",
+      "Python",
+      "PyTorch",
+      "SQL",
+      "TensorFlow"
+    ],
+    "must_have_skills": [
+      "Machine Learning",
+      "Python"
+    ],
+    "preferred_skills": [
+      "AWS",
+      "Deep Learning",
+      "FastAPI",
+      "Generative AI"
+    ],
+    "minimum_experience_years": 5.0,
+    "skill_year_requirements": {
+      "Machine Learning": 5.0,
+      "Python": 5.0
+    },
+    "required_education": "Bachelor's"
+  },
+  "search_mode": "hybrid",
+  "must_have_filter_enabled": true,
+  "candidate_pool_size": 36,
+  "filtered_candidate_count": 33,
+  "retrieval_latency_ms": 9.48
+}

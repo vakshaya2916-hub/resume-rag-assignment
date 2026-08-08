@@ -1,0 +1,28 @@
+Lily Anderson
+Quality Assurance Analyst
+Minneapolis, MN | lily.anderson@example.com | +1 (555) 233-1133
+
+PROFESSIONAL SUMMARY
+Quality Assurance Analyst with 3 years of professional experience who improves product quality through clear requirements, user-focused design, and repeatable delivery practices. Known for practical communication, measurable outcomes, clean documentation, and dependable cross-functional delivery.
+
+TECHNICAL SKILLS
+Selenium, API Testing, Jira, Agile, SQL, Test Automation, Postman, Git, Business Analysis
+
+PROFESSIONAL EXPERIENCE
+Quality Assurance Analyst | QualityFirst Digital | 2024 - Present
+- Created Selenium workflows that increased release coverage and shortened regression cycles by 39%.
+- Used API Testing and Jira to identify high-risk scenarios, clarify acceptance criteria, and prevent escaped defects.
+- Collaborated with engineering, design, and product stakeholders during planning, reviews, and release readiness.
+
+Quality Assurance Analyst | ProductLab | 2023 - 2024
+- Maintained traceable documentation, dashboards, and continuous-improvement actions across Agile teams.
+- Used API Testing and Jira to identify high-risk scenarios, clarify acceptance criteria, and prevent escaped defects.
+
+EDUCATION
+Bachelor's in Software Engineering | Fictional State University
+
+PROJECTS
+Delivered a portfolio case study using Selenium, API Testing, and Jira, with objectives, evidence, and measured outcomes.
+
+CERTIFICATIONS
+ISTQB Foundation Level

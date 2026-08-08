@@ -1,0 +1,9 @@
+QA Automation Engineer
+
+We need an engineer to expand automated regression coverage for web services and user interfaces.
+
+Required: 4+ years of professional experience with Test Automation and Selenium.
+Critical skills: Test Automation, Selenium, Playwright, Python, Java, API Testing, Pytest, CI/CD, Git, and Agile.
+The role designs maintainable test frameworks, validates REST APIs, improves pipeline feedback, and investigates release risks.
+Preferred: Cypress, Docker, Jenkins, performance testing, and ISTQB certification.
+Education: Bachelor's degree in computer science or equivalent practical experience.

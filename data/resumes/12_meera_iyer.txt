@@ -1,0 +1,28 @@
+Meera Iyer
+Mobile Application Developer
+Hyderabad, India | meera.iyer@example.com | +1 (555) 212-1112
+
+PROFESSIONAL SUMMARY
+Mobile Application Developer with 5 years of professional experience who delivers reliable customer-facing software and scalable backend services. Known for practical communication, measurable outcomes, clean documentation, and dependable cross-functional delivery.
+
+TECHNICAL SKILLS
+Flutter, React Native, Android, iOS, JavaScript, REST APIs, Firebase, Git, Agile, UX Design
+
+PROFESSIONAL EXPERIENCE
+Mobile Application Developer | Orbit Software | 2023 - Present
+- Delivered Flutter services and interfaces used by more than 120,000 monthly users with 99.95% availability.
+- Modernized a legacy platform using React Native, automated tests, and incremental deployment controls.
+- Designed secure Android integrations, improving response time by 36% and reducing production defects.
+
+Mobile Application Developer | Maple Commerce | 2021 - 2023
+- Reviewed designs and code, documented trade-offs, and coached team members during Agile delivery.
+- Modernized a legacy platform using React Native, automated tests, and incremental deployment controls.
+
+EDUCATION
+Bachelor's in Computer Applications | Fictional State University
+
+PROJECTS
+Built an end-to-end application using Flutter, React Native, and Android, including automated tests and deployment documentation.
+
+CERTIFICATIONS
+Google Associate Android Developer

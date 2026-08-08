@@ -1,0 +1,9 @@
+Senior Data Engineer
+
+The analytics platform team needs an engineer to design reliable batch pipelines and curated data products.
+
+Required: 4+ years of professional experience with Python, SQL, and ETL pipelines.
+Critical skills: Python, SQL, ETL, Spark, Airflow, Data Warehousing, and a cloud platform.
+The role owns data quality checks, orchestration, lineage, performance tuning, and stakeholder-ready documentation.
+Preferred: Snowflake, BigQuery, dbt, Docker, CI/CD, and experience with high-volume datasets.
+Education: Bachelor's degree in computer science, engineering, or a quantitative discipline.

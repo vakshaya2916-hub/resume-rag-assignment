@@ -1,0 +1,28 @@
+Ryan Cooper
+Senior Business Analyst
+Charlotte, NC | ryan.cooper@example.com | +1 (555) 236-1136
+
+PROFESSIONAL SUMMARY
+Senior Business Analyst with 4 years of professional experience who improves product quality through clear requirements, user-focused design, and repeatable delivery practices. Known for practical communication, measurable outcomes, clean documentation, and dependable cross-functional delivery.
+
+TECHNICAL SKILLS
+Business Analysis, SQL, Jira, Agile, Product Management, Power BI, Excel, Risk Management, REST APIs, Tableau
+
+PROFESSIONAL EXPERIENCE
+Senior Business Analyst | QualityFirst Digital | 2023 - Present
+- Created Business Analysis workflows that increased release coverage and shortened regression cycles by 39%.
+- Used SQL and Jira to identify high-risk scenarios, clarify acceptance criteria, and prevent escaped defects.
+- Collaborated with engineering, design, and product stakeholders during planning, reviews, and release readiness.
+
+Business Analyst | ProductLab | 2022 - 2023
+- Maintained traceable documentation, dashboards, and continuous-improvement actions across Agile teams.
+- Used SQL and Jira to identify high-risk scenarios, clarify acceptance criteria, and prevent escaped defects.
+
+EDUCATION
+Master's in Business Administration | Fictional State University
+
+PROJECTS
+Delivered a portfolio case study using Business Analysis, SQL, and Jira, with objectives, evidence, and measured outcomes.
+
+CERTIFICATIONS
+IIBA Certified Business Analysis Professional

@@ -1,0 +1,413 @@
+{
+  "job_description": "Senior Machine Learning Engineer\n\nWe are hiring a Senior Machine Learning Engineer to build, deploy, and monitor predictive services for customer-facing products.\n\nRequired: 5+ years of professional experience with Python and Machine Learning.\nCritical skills: Python, Machine Learning, SQL, MLOps, Docker, and either TensorFlow or PyTorch.\nThe engineer will create training pipelines, production APIs, model evaluation, monitoring, and cloud deployment workflows.\nPreferred: AWS, Deep Learning, Generative AI, FastAPI, and experience mentoring engineers.\nEducation: Bachelor's degree in computer science, data science, engineering, or a related field.",
+  "top_matches": [
+    {
+      "candidate_name": "John Doe",
+      "resume_path": "data/resumes/01_john_doe.pdf",
+      "match_score": 95,
+      "matched_skills": [
+        "AWS",
+        "Deep Learning",
+        "Docker",
+        "Machine Learning",
+        "MLOps",
+        "Monitoring",
+        "Python",
+        "PyTorch",
+        "SQL",
+        "TensorFlow"
+      ],
+      "relevant_excerpts": [
+        "Experience Senior Machine Learning Engineer | Northstar AI | 2022 - Present ● Designed and deployed Python solutions that improved model quality by 18% while reducing inference latency by 31%. ● Built reproducible Machine Learning pipelines with automated val…",
+        "Skills Python, Machine Learning, Deep Learning, TensorFlow, PyTorch, scikit-learn, SQL, AWS, MLOps, Docker",
+        "Projects Created a production portfolio project combining Python, Machine Learning, and Deep Learning with documented evaluation metrics."
+      ],
+      "reasoning": "Matched 10 of 12 critical skills: AWS, Deep Learning, Docker, Machine Learning, MLOps, Monitoring, Python, PyTorch. The candidate reports 7 years of experience and meets the 5-year minimum. Strongest evidence appears in Experience, Skills, Projects sections. Semantic relevance 47%.",
+      "matched_sections": [
+        "Experience",
+        "Skills",
+        "Projects"
+      ],
+      "experience_years": 7.0,
+      "education": [
+        "Master's"
+      ],
+      "score_breakdown": {
+        "semantic": 100.0,
+        "keyword": 87.0,
+        "experience": 100.0,
+        "education": 100.0
+      },
+      "requirement_failures": []
+    },
+    {
+      "candidate_name": "Sarah Chen",
+      "resume_path": "data/resumes/04_sarah_chen.pdf",
+      "match_score": 74,
+      "matched_skills": [
+        "AWS",
+        "Deep Learning",
+        "Docker",
+        "Machine Learning",
+        "MLOps",
+        "Monitoring",
+        "Python",
+        "PyTorch",
+        "TensorFlow"
+      ],
+      "relevant_excerpts": [
+        "Skills Python, Computer Vision, Deep Learning, Machine Learning, PyTorch, TensorFlow, NumPy, Docker, AWS, MLOps",
+        "Experience Computer Vision Engineer | Northstar AI | 2022 - Present ● Designed and deployed Python solutions that improved model quality by 18% while reducing inference latency by 31%. ● Built reproducible Computer Vision pipelines with automated validation,…",
+        "Projects Created a production portfolio project combining Python, Computer Vision, and Deep Learning with documented evaluation metrics."
+      ],
+      "reasoning": "Matched 9 of 12 critical skills: AWS, Deep Learning, Docker, Machine Learning, MLOps, Monitoring, Python, PyTorch. The candidate reports 6 years of experience and meets the 5-year minimum. Strongest evidence appears in Skills, Experience, Projects sections. Semantic relevance 34%.",
+      "matched_sections": [
+        "Skills",
+        "Experience",
+        "Projects"
+      ],
+      "experience_years": 6.0,
+      "education": [
+        "Master's"
+      ],
+      "score_breakdown": {
+        "semantic": 58.74,
+        "keyword": 80.05,
+        "experience": 100.0,
+        "education": 100.0
+      },
+      "requirement_failures": []
+    },
+    {
+      "candidate_name": "Priya Nair",
+      "resume_path": "data/resumes/02_priya_nair.docx",
+      "match_score": 72,
+      "matched_skills": [
+        "AWS",
+        "Machine Learning",
+        "MLOps",
+        "Monitoring",
+        "Python",
+        "SQL",
+        "TensorFlow"
+      ],
+      "relevant_excerpts": [
+        "Projects Created a production portfolio project combining Python, Machine Learning, and Statistics with documented evaluation metrics.",
+        "Experience Data Scientist | Northstar AI | 2023 - Present Designed and deployed Python solutions that improved model quality by 18% while reducing inference latency by 31%. Built reproducible Machine Learning pipelines with automated validation, versioning, m…",
+        "Skills Python, Machine Learning, Statistics, Pandas, NumPy, scikit-learn, SQL, Tableau, AWS, MLOps"
+      ],
+      "reasoning": "Matched 7 of 12 critical skills: AWS, Machine Learning, MLOps, Monitoring, Python, SQL, TensorFlow. The candidate reports 5 years of experience and meets the 5-year minimum. Strongest evidence appears in Projects, Experience, Skills sections. Semantic relevance 37%.",
+      "matched_sections": [
+        "Projects",
+        "Experience",
+        "Skills"
+      ],
+      "experience_years": 5.0,
+      "education": [
+        "Master's"
+      ],
+      "score_breakdown": {
+        "semantic": 68.39,
+        "keyword": 63.82,
+        "experience": 100.0,
+        "education": 100.0
+      },
+      "requirement_failures": []
+    },
+    {
+      "candidate_name": "Miguel Santos",
+      "resume_path": "data/resumes/03_miguel_santos.txt",
+      "match_score": 47,
+      "matched_skills": [
+        "Docker",
+        "FastAPI",
+        "Generative AI",
+        "Machine Learning",
+        "Monitoring",
+        "Python",
+        "PyTorch",
+        "SQL",
+        "TensorFlow"
+      ],
+      "relevant_excerpts": [
+        "Certifications Google Professional Machine Learning Engineer",
+        "Skills Python, NLP, Generative AI, Machine Learning, PyTorch, TensorFlow, FastAPI, Docker, GCP, SQL",
+        "Experience NLP Engineer | Northstar AI | 2023 - Present - Designed and deployed Python solutions that improved model quality by 18% while reducing inference latency by 31%. - Built reproducible NLP pipelines with automated validation, versioning, monitoring,…"
+      ],
+      "reasoning": "Matched 9 of 12 critical skills: Docker, FastAPI, Generative AI, Machine Learning, Monitoring, Python, PyTorch, SQL. The candidate reports 4 years of experience and does not meet the 5-year minimum. Strongest evidence appears in Certifications, Skills, Experience sections. Semantic relevance 30%.",
+      "matched_sections": [
+        "Certifications",
+        "Skills",
+        "Experience"
+      ],
+      "experience_years": 4.0,
+      "education": [
+        "Master's"
+      ],
+      "score_breakdown": {
+        "semantic": 46.13,
+        "keyword": 77.9,
+        "experience": 80.0,
+        "education": 100.0
+      },
+      "requirement_failures": [
+        "4 years is below the 5-year minimum"
+      ]
+    },
+    {
+      "candidate_name": "Ahmed Khan",
+      "resume_path": "data/resumes/05_ahmed_khan.docx",
+      "match_score": 47,
+      "matched_skills": [
+        "Deep Learning",
+        "Docker",
+        "FastAPI",
+        "Generative AI",
+        "Machine Learning",
+        "Monitoring",
+        "Python",
+        "PyTorch"
+      ],
+      "relevant_excerpts": [
+        "Skills Python, Generative AI, NLP, Deep Learning, PyTorch, Machine Learning, FastAPI, Docker, Azure, Git",
+        "Experience AI Research Engineer | Northstar AI | 2024 - Present Designed and deployed Python solutions that improved model quality by 18% while reducing inference latency by 31%. Built reproducible Generative AI pipelines with automated validation, versioning…",
+        "Projects Created a production portfolio project combining Python, Generative AI, and NLP with documented evaluation metrics."
+      ],
+      "reasoning": "Matched 8 of 12 critical skills: Deep Learning, Docker, FastAPI, Generative AI, Machine Learning, Monitoring, Python, PyTorch. The candidate reports 3 years of experience and does not meet the 5-year minimum. Strongest evidence appears in Skills, Experience, Projects sections. Semantic relevance 33%.",
+      "matched_sections": [
+        "Skills",
+        "Experience",
+        "Projects"
+      ],
+      "experience_years": 3.0,
+      "education": [
+        "PhD",
+        "Associate"
+      ],
+      "score_breakdown": {
+        "semantic": 55.75,
+        "keyword": 72.47,
+        "experience": 60.0,
+        "education": 100.0
+      },
+      "requirement_failures": [
+        "3 years is below the 5-year minimum"
+      ]
+    },
+    {
+      "candidate_name": "David Kim",
+      "resume_path": "data/resumes/07_david_kim.pdf",
+      "match_score": 35,
+      "matched_skills": [
+        "AWS",
+        "Docker",
+        "FastAPI",
+        "Python"
+      ],
+      "relevant_excerpts": [
+        "Experience Senior Python Backend Engineer | Orbit Software | 2021 - Present ● Delivered Python services and interfaces used by more than 120,000 monthly users with 99.95% availability. ● Modernized a legacy platform using Django, automated tests, and incremen…",
+        "Summary Senior Python Backend Engineer with 8 years of professional experience who delivers reliable customer-facing software and scalable backend services. Known for practical communication, measurable outcomes, clean documentation, and dependable cross-func…",
+        "Skills Python, Django, FastAPI, REST APIs, Microservices, PostgreSQL, Redis, Docker, Kubernetes, AWS, CI/CD"
+      ],
+      "reasoning": "Matched 4 of 12 critical skills: AWS, Docker, FastAPI, Python. The candidate reports 8 years of experience and meets the 5-year minimum. Strongest evidence appears in Experience, Summary, Skills sections. Semantic relevance 26%.",
+      "matched_sections": [
+        "Experience",
+        "Summary",
+        "Skills"
+      ],
+      "experience_years": 8.0,
+      "education": [
+        "Bachelor's",
+        "Associate"
+      ],
+      "score_breakdown": {
+        "semantic": 31.98,
+        "keyword": 44.32,
+        "experience": 100.0,
+        "education": 100.0
+      },
+      "requirement_failures": [
+        "missing required skills: Machine Learning"
+      ]
+    },
+    {
+      "candidate_name": "Grace Lee",
+      "resume_path": "data/resumes/25_grace_lee.pdf",
+      "match_score": 33,
+      "matched_skills": [
+        "AWS",
+        "Docker",
+        "Monitoring",
+        "Python",
+        "SQL"
+      ],
+      "relevant_excerpts": [
+        "Summary Senior Data Engineer with 7 years of professional experience who turns operational data into trusted pipelines, analytical models, and decision-ready insights. Known for practical communication, measurable outcomes, clean documentation, and dependable…",
+        "Skills Python, SQL, Spark, Airflow, ETL, AWS, Data Warehousing, Snowflake, Docker, Git, CI/CD",
+        "Experience Senior Data Engineer | DataRiver Solutions | 2022 - Present ● Built Python and SQL pipelines processing more than 40 million records per day with quality checks and lineage. ● Modeled curated datasets with Spark, reducing dashboard refresh time by…"
+      ],
+      "reasoning": "Matched 5 of 12 critical skills: AWS, Docker, Monitoring, Python, SQL. The candidate reports 7 years of experience and meets the 5-year minimum. Strongest evidence appears in Summary, Skills, Experience sections. Semantic relevance 23%.",
+      "matched_sections": [
+        "Summary",
+        "Skills",
+        "Experience"
+      ],
+      "experience_years": 7.0,
+      "education": [
+        "Master's"
+      ],
+      "score_breakdown": {
+        "semantic": 22.45,
+        "keyword": 47.59,
+        "experience": 100.0,
+        "education": 100.0
+      },
+      "requirement_failures": [
+        "missing required skills: Machine Learning"
+      ]
+    },
+    {
+      "candidate_name": "Liam Brown",
+      "resume_path": "data/resumes/13_liam_brown.pdf",
+      "match_score": 32,
+      "matched_skills": [
+        "AWS",
+        "Docker",
+        "Monitoring",
+        "Python"
+      ],
+      "relevant_excerpts": [
+        "Experience Senior DevOps Engineer | CloudBridge Systems | 2022 - Present ● Automated multi-environment infrastructure with AWS and Kubernetes, reducing provisioning time from days to under one hour. ● Operated container platforms using Terraform, capacity pla…",
+        "Summary Senior DevOps Engineer with 7 years of professional experience who automates cloud infrastructure and improves platform reliability, security, and developer experience. Known for practical communication, measurable outcomes, clean documentation, and d…",
+        "Profile Liam Brown Senior DevOps Engineer Dublin, Ireland | liam.brown@example.com | +1 (555) 213-1113"
+      ],
+      "reasoning": "Matched 4 of 12 critical skills: AWS, Docker, Monitoring, Python. The candidate reports 7 years of experience and meets the 5-year minimum. Strongest evidence appears in Experience, Summary, Profile sections. Semantic relevance 24%.",
+      "matched_sections": [
+        "Experience",
+        "Summary",
+        "Profile"
+      ],
+      "experience_years": 7.0,
+      "education": [
+        "Bachelor's"
+      ],
+      "score_breakdown": {
+        "semantic": 26.59,
+        "keyword": 40.01,
+        "experience": 100.0,
+        "education": 100.0
+      },
+      "requirement_failures": [
+        "missing required skills: Machine Learning"
+      ]
+    },
+    {
+      "candidate_name": "Samuel Green",
+      "resume_path": "data/resumes/28_samuel_green.pdf",
+      "match_score": 31,
+      "matched_skills": [
+        "AWS",
+        "Monitoring",
+        "Python",
+        "SQL"
+      ],
+      "relevant_excerpts": [
+        "Experience Database and ETL Developer | DataRiver Solutions | 2022 - Present ● Built SQL and Python pipelines processing more than 40 million records per day with quality checks and lineage. ● Modeled curated datasets with ETL, reducing dashboard refresh time…",
+        "Projects Created a batch and analytical data platform using SQL, Python, and ETL, including data quality metrics.",
+        "Summary Database and ETL Developer with 6 years of professional experience who turns operational data into trusted pipelines, analytical models, and decision-ready insights. Known for practical communication, measurable outcomes, clean documentation, and depe…"
+      ],
+      "reasoning": "Matched 4 of 12 critical skills: AWS, Monitoring, Python, SQL. The candidate reports 6 years of experience and meets the 5-year minimum. Strongest evidence appears in Experience, Projects, Summary sections. Semantic relevance 24%.",
+      "matched_sections": [
+        "Experience",
+        "Projects",
+        "Summary"
+      ],
+      "experience_years": 6.0,
+      "education": [
+        "Bachelor's",
+        "Associate"
+      ],
+      "score_breakdown": {
+        "semantic": 25.3,
+        "keyword": 37.85,
+        "experience": 100.0,
+        "education": 100.0
+      },
+      "requirement_failures": [
+        "missing required skills: Machine Learning"
+      ]
+    },
+    {
+      "candidate_name": "Arjun Menon",
+      "resume_path": "data/resumes/26_arjun_menon.docx",
+      "match_score": 31,
+      "matched_skills": [
+        "AWS",
+        "Monitoring",
+        "Python",
+        "SQL"
+      ],
+      "relevant_excerpts": [
+        "Summary Analytics Engineer with 5 years of professional experience who turns operational data into trusted pipelines, analytical models, and decision-ready insights. Known for practical communication, measurable outcomes, clean documentation, and dependable c…",
+        "Experience Analytics Engineer | DataRiver Solutions | 2023 - Present Built SQL and Python pipelines processing more than 40 million records per day with quality checks and lineage. Modeled curated datasets with dbt, reducing dashboard refresh time by 47% and…",
+        "Skills SQL, Python, dbt, Snowflake, ETL, Data Warehousing, Airflow, Tableau, AWS, Git, Statistics"
+      ],
+      "reasoning": "Matched 4 of 12 critical skills: AWS, Monitoring, Python, SQL. The candidate reports 5 years of experience and meets the 5-year minimum. Strongest evidence appears in Summary, Experience, Skills sections. Semantic relevance 22%.",
+      "matched_sections": [
+        "Summary",
+        "Experience",
+        "Skills"
+      ],
+      "experience_years": 5.0,
+      "education": [
+        "Bachelor's"
+      ],
+      "score_breakdown": {
+        "semantic": 20.9,
+        "keyword": 42.16,
+        "experience": 100.0,
+        "education": 100.0
+      },
+      "requirement_failures": [
+        "missing required skills: Machine Learning"
+      ]
+    }
+  ],
+  "requirements": {
+    "critical_skills": [
+      "AWS",
+      "Deep Learning",
+      "Docker",
+      "FastAPI",
+      "Generative AI",
+      "Machine Learning",
+      "MLOps",
+      "Monitoring",
+      "Python",
+      "PyTorch",
+      "SQL",
+      "TensorFlow"
+    ],
+    "must_have_skills": [
+      "Machine Learning",
+      "Python"
+    ],
+    "preferred_skills": [
+      "AWS",
+      "Deep Learning",
+      "FastAPI",
+      "Generative AI"
+    ],
+    "minimum_experience_years": 5.0,
+    "skill_year_requirements": {
+      "Machine Learning": 5.0,
+      "Python": 5.0
+    },
+    "required_education": "Bachelor's"
+  },
+  "search_mode": "hybrid",
+  "must_have_filter_enabled": false,
+  "candidate_pool_size": 36,
+  "filtered_candidate_count": 0,
+  "retrieval_latency_ms": 39.29
+}

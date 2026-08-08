@@ -1,0 +1,286 @@
+{
+  "evaluation_note": "Offline metrics use deterministic hashing vectors so the notebook and tests are reproducible. Run without --offline to evaluate the Hugging Face + Chroma production path.",
+  "dataset": {
+    "resume_count": 36,
+    "job_description_count": 6,
+    "gold_label_file": "data/evaluation/gold_labels.json"
+  },
+  "build": {
+    "vector_count": 252,
+    "reused_existing_index": true
+  },
+  "summary": {
+    "semantic": {
+      "query_count": 6,
+      "precision_at_5": 0.9333333333333332,
+      "recall_at_10": 0.9111111111111111,
+      "mrr": 1.0,
+      "ndcg_at_10": 0.9353971918656278,
+      "mean_latency_ms": 15.743889333255842,
+      "p95_latency_ms": 31.733924249806478
+    },
+    "hybrid": {
+      "query_count": 6,
+      "precision_at_5": 0.9,
+      "recall_at_10": 0.9666666666666667,
+      "mrr": 1.0,
+      "ndcg_at_10": 0.9652414829746655,
+      "mean_latency_ms": 10.968026666584288,
+      "p95_latency_ms": 11.21409574966492
+    }
+  },
+  "per_query": [
+    {
+      "mode": "semantic",
+      "job_description": "senior_machine_learning_engineer.txt",
+      "precision_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "mrr": 1.0,
+      "ndcg_at_10": 1.0,
+      "latency_ms": 38.524969999798486,
+      "top_10": [
+        "01_john_doe.pdf",
+        "02_priya_nair.docx",
+        "04_sarah_chen.pdf",
+        "05_ahmed_khan.docx",
+        "03_miguel_santos.txt",
+        "06_emily_johnson.txt",
+        "07_david_kim.pdf",
+        "13_liam_brown.pdf",
+        "35_emma_taylor.docx",
+        "28_samuel_green.pdf"
+      ]
+    },
+    {
+      "mode": "semantic",
+      "job_description": "cloud_devops_engineer.txt",
+      "precision_at_5": 0.8,
+      "recall_at_10": 0.8333333333333334,
+      "mrr": 1.0,
+      "ndcg_at_10": 0.8829374068620365,
+      "latency_ms": 11.091345999830082,
+      "top_10": [
+        "16_ethan_miller.pdf",
+        "13_liam_brown.pdf",
+        "14_rohan_gupta.docx",
+        "15_isabella_rossi.txt",
+        "18_lucas_silva.txt",
+        "17_fatima_zahra.docx",
+        "31_hannah_moore.pdf",
+        "25_grace_lee.pdf",
+        "32_vivek_shah.docx",
+        "24_jacob_thompson.txt"
+      ]
+    },
+    {
+      "mode": "semantic",
+      "job_description": "senior_data_engineer.txt",
+      "precision_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "mrr": 1.0,
+      "ndcg_at_10": 0.9833032486989473,
+      "latency_ms": 11.337833000197861,
+      "top_10": [
+        "25_grace_lee.pdf",
+        "29_kavya_reddy.docx",
+        "28_samuel_green.pdf",
+        "26_arjun_menon.docx",
+        "30_daniel_white.txt",
+        "06_emily_johnson.txt",
+        "04_sarah_chen.pdf",
+        "03_miguel_santos.txt",
+        "02_priya_nair.docx",
+        "27_chloe_bernard.txt"
+      ]
+    },
+    {
+      "mode": "semantic",
+      "job_description": "full_stack_developer.txt",
+      "precision_at_5": 1.0,
+      "recall_at_10": 0.8333333333333334,
+      "mrr": 1.0,
+      "ndcg_at_10": 0.8922108454754891,
+      "latency_ms": 11.10708899977908,
+      "top_10": [
+        "10_sophia_martin.pdf",
+        "08_aisha_patel.docx",
+        "11_noah_williams.docx",
+        "07_david_kim.pdf",
+        "12_meera_iyer.txt",
+        "24_jacob_thompson.txt",
+        "13_liam_brown.pdf",
+        "32_vivek_shah.docx",
+        "35_emma_taylor.docx",
+        "18_lucas_silva.txt"
+      ]
+    },
+    {
+      "mode": "semantic",
+      "job_description": "cybersecurity_analyst.txt",
+      "precision_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "mrr": 1.0,
+      "ndcg_at_10": 1.0,
+      "latency_ms": 11.360786999830452,
+      "top_10": [
+        "19_olivia_davis.pdf",
+        "21_nandini_rao.txt",
+        "20_benjamin_wilson.docx",
+        "22_henry_clark.pdf",
+        "23_zainab_ali.docx",
+        "24_jacob_thompson.txt",
+        "17_fatima_zahra.docx",
+        "18_lucas_silva.txt",
+        "36_ryan_cooper.txt",
+        "13_liam_brown.pdf"
+      ]
+    },
+    {
+      "mode": "semantic",
+      "job_description": "qa_automation_engineer.txt",
+      "precision_at_5": 0.8,
+      "recall_at_10": 0.8,
+      "mrr": 1.0,
+      "ndcg_at_10": 0.8539316501572937,
+      "latency_ms": 11.041311000099086,
+      "top_10": [
+        "31_hannah_moore.pdf",
+        "32_vivek_shah.docx",
+        "33_lily_anderson.txt",
+        "13_liam_brown.pdf",
+        "24_jacob_thompson.txt",
+        "15_isabella_rossi.txt",
+        "11_noah_williams.docx",
+        "04_sarah_chen.pdf",
+        "16_ethan_miller.pdf",
+        "07_david_kim.pdf"
+      ]
+    },
+    {
+      "mode": "hybrid",
+      "job_description": "senior_machine_learning_engineer.txt",
+      "precision_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "mrr": 1.0,
+      "ndcg_at_10": 1.0,
+      "latency_ms": 11.293766999642685,
+      "top_10": [
+        "01_john_doe.pdf",
+        "04_sarah_chen.pdf",
+        "02_priya_nair.docx",
+        "03_miguel_santos.txt",
+        "05_ahmed_khan.docx",
+        "07_david_kim.pdf",
+        "25_grace_lee.pdf",
+        "13_liam_brown.pdf",
+        "28_samuel_green.pdf",
+        "26_arjun_menon.docx"
+      ]
+    },
+    {
+      "mode": "hybrid",
+      "job_description": "cloud_devops_engineer.txt",
+      "precision_at_5": 0.8,
+      "recall_at_10": 1.0,
+      "mrr": 1.0,
+      "ndcg_at_10": 0.9838048780283076,
+      "latency_ms": 10.84295500004373,
+      "top_10": [
+        "16_ethan_miller.pdf",
+        "13_liam_brown.pdf",
+        "14_rohan_gupta.docx",
+        "15_isabella_rossi.txt",
+        "18_lucas_silva.txt",
+        "17_fatima_zahra.docx",
+        "07_david_kim.pdf",
+        "11_noah_williams.docx",
+        "25_grace_lee.pdf",
+        "31_hannah_moore.pdf"
+      ]
+    },
+    {
+      "mode": "hybrid",
+      "job_description": "senior_data_engineer.txt",
+      "precision_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "mrr": 1.0,
+      "ndcg_at_10": 0.9796825595768973,
+      "latency_ms": 10.916115000327409,
+      "top_10": [
+        "25_grace_lee.pdf",
+        "29_kavya_reddy.docx",
+        "28_samuel_green.pdf",
+        "26_arjun_menon.docx",
+        "30_daniel_white.txt",
+        "27_chloe_bernard.txt",
+        "03_miguel_santos.txt",
+        "04_sarah_chen.pdf",
+        "01_john_doe.pdf",
+        "02_priya_nair.docx"
+      ]
+    },
+    {
+      "mode": "hybrid",
+      "job_description": "full_stack_developer.txt",
+      "precision_at_5": 0.8,
+      "recall_at_10": 1.0,
+      "mrr": 1.0,
+      "ndcg_at_10": 0.9740298100854945,
+      "latency_ms": 10.841813999832084,
+      "top_10": [
+        "08_aisha_patel.docx",
+        "10_sophia_martin.pdf",
+        "07_david_kim.pdf",
+        "11_noah_williams.docx",
+        "32_vivek_shah.docx",
+        "12_meera_iyer.txt",
+        "24_jacob_thompson.txt",
+        "13_liam_brown.pdf",
+        "09_carlos_rivera.txt",
+        "14_rohan_gupta.docx"
+      ]
+    },
+    {
+      "mode": "hybrid",
+      "job_description": "cybersecurity_analyst.txt",
+      "precision_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "mrr": 1.0,
+      "ndcg_at_10": 1.0,
+      "latency_ms": 10.938426999928197,
+      "top_10": [
+        "19_olivia_davis.pdf",
+        "20_benjamin_wilson.docx",
+        "21_nandini_rao.txt",
+        "22_henry_clark.pdf",
+        "23_zainab_ali.docx",
+        "24_jacob_thompson.txt",
+        "17_fatima_zahra.docx",
+        "18_lucas_silva.txt",
+        "16_ethan_miller.pdf",
+        "13_liam_brown.pdf"
+      ]
+    },
+    {
+      "mode": "hybrid",
+      "job_description": "qa_automation_engineer.txt",
+      "precision_at_5": 0.8,
+      "recall_at_10": 0.8,
+      "mrr": 1.0,
+      "ndcg_at_10": 0.8539316501572937,
+      "latency_ms": 10.975081999731628,
+      "top_10": [
+        "31_hannah_moore.pdf",
+        "32_vivek_shah.docx",
+        "33_lily_anderson.txt",
+        "13_liam_brown.pdf",
+        "24_jacob_thompson.txt",
+        "16_ethan_miller.pdf",
+        "15_isabella_rossi.txt",
+        "11_noah_williams.docx",
+        "07_david_kim.pdf",
+        "17_fatima_zahra.docx"
+      ]
+    }
+  ]
+}

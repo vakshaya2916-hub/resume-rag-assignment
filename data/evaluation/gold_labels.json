@@ -1,0 +1,48 @@
+{
+  "senior_machine_learning_engineer.txt": [
+    "01_john_doe.pdf",
+    "02_priya_nair.docx",
+    "04_sarah_chen.pdf",
+    "03_miguel_santos.txt",
+    "05_ahmed_khan.docx"
+  ],
+  "cloud_devops_engineer.txt": [
+    "13_liam_brown.pdf",
+    "16_ethan_miller.pdf",
+    "14_rohan_gupta.docx",
+    "15_isabella_rossi.txt",
+    "17_fatima_zahra.docx",
+    "07_david_kim.pdf"
+  ],
+  "senior_data_engineer.txt": [
+    "25_grace_lee.pdf",
+    "29_kavya_reddy.docx",
+    "26_arjun_menon.docx",
+    "28_samuel_green.pdf",
+    "02_priya_nair.docx",
+    "30_daniel_white.txt"
+  ],
+  "full_stack_developer.txt": [
+    "08_aisha_patel.docx",
+    "10_sophia_martin.pdf",
+    "07_david_kim.pdf",
+    "11_noah_williams.docx",
+    "09_carlos_rivera.txt",
+    "12_meera_iyer.txt"
+  ],
+  "cybersecurity_analyst.txt": [
+    "19_olivia_davis.pdf",
+    "21_nandini_rao.txt",
+    "20_benjamin_wilson.docx",
+    "22_henry_clark.pdf",
+    "24_jacob_thompson.txt",
+    "23_zainab_ali.docx"
+  ],
+  "qa_automation_engineer.txt": [
+    "31_hannah_moore.pdf",
+    "32_vivek_shah.docx",
+    "33_lily_anderson.txt",
+    "10_sophia_martin.pdf",
+    "24_jacob_thompson.txt"
+  ]
+}
